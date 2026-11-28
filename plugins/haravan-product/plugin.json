@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "haravan-product",
+  "version": "1.0.1",
+  "description": "Haravan Product skills.",
+  "author": {
+    "name": "Haravan Product"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Haravan Product",
+        "shortDescription": "Haravan product skills",
+        "longDescription": "Product skills for Codex.",
+        "developerName": "Haravan Product",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Use relevant product skills. Follow the target project instructions and task-specific approval requirements."
+      }
+    }
+  }
+}

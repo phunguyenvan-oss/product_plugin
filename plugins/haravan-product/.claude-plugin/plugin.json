@@ -1,0 +1,9 @@
+{
+  "name": "haravan-product",
+  "displayName": "Haravan Product",
+  "version": "1.0.1",
+  "description": "Product skills for product teams.",
+  "author": {
+    "name": "Haravan Product"
+  }
+}

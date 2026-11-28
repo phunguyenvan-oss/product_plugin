@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "haravan-product-marketplace",
+  "description": "Product skills for Codex and Claude.",
+  "owner": {
+    "name": "Haravan Product"
+  },
+  "plugins": [
+    {
+      "name": "haravan-product",
+      "source": "./plugins/haravan-product",
+      "description": "Product skills.",
+      "version": "1.0.1"
+    }
+  ]
+}

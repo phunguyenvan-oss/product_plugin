@@ -1,0 +1,20 @@
+{
+  "name": "haravan-product-marketplace",
+  "interface": {
+    "displayName": "Haravan Product"
+  },
+  "plugins": [
+    {
+      "name": "haravan-product",
+      "source": {
+        "source": "local",
+        "path": "./plugins/haravan-product"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
