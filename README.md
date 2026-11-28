@@ -2,6 +2,11 @@
 
 Reusable Product skills, role agents, and declarative workflow references for Codex and Claude. Project-specific repositories, sources, templates, detailed routing, destinations, and approval requirements are supplied by the Product Owner for each task.
 
+
+> **Latest plugin version: v1.0.4**
+>
+> After updating, confirm Haravan Product shows this version.
+
 ## Install in Codex
 
 Run in Terminal:
@@ -40,13 +45,11 @@ Check that Haravan Product is enabled and shows the expected version. If Codex s
 
 ### Claude Desktop Pro/Plus
 
-1. Open **Customize → Plugins**.
-2. Open the menu for the `haravan-product-marketplace` marketplace and choose **Sync** or **Check for updates**.
-3. Open **Haravan Product** and click **Update** if available.
-4. Confirm the plugin detail page shows the new version. If it still shows the old version, sync the marketplace again and confirm it points to `phunguyenvan-oss/product_plugin` on the repository's default branch.
-5. If Claude offers **Sync automatically**, enable it to have the marketplace refresh automatically.
+1. In Claude Desktop, open **Plugins → Add → Manage Marketplaces**.
+2. Find **haravan-product-marketplace**, click **…**, then **Check for updates**.
+3. Go back to **Plugins**, open **Haravan Product**, and click **Update**.
+4. Confirm the plugin shows the latest version listed at the top of this README.
 
-A GitHub push alone does not ensure Claude Desktop has synchronized the marketplace. It may continue showing the last synced version until the refresh completes.
 
 ## Templates
 

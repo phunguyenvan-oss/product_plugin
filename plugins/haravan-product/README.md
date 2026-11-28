@@ -27,32 +27,7 @@ codex plugin add haravan-product@haravan-product-marketplace
 
 ### Claude Desktop Pro/Plus
 
-In Claude Desktop, open **Customize → Plugins → Add → Add marketplace → Add from a repository**, enter `phunguyenvan-oss/product_plugin`, sync the marketplace, then add/enable **Haravan Product**.
-
-In Claude Desktop chat, select a plugin skill or ask Claude to take a named role. Native role-agent delegation is available in Cowork and Claude Code. See the [team member guide](references/team-member-guide.md).
-
-## Update
-
-When a new plugin version is published, update the marketplace catalog and plugin metadata versions, then push the changes to the repository's default branch. The plugin source is edited directly; no build step is required.
-
-### Codex CLI/Desktop
-
-Open Terminal and run:
-
-```bash
-codex plugin marketplace upgrade haravan-product-marketplace
-codex plugin list
-```
-
-The first command refreshes the marketplace catalog; then check that Haravan Product is enabled and reports the expected version. If the installed plugin still shows the previous version, update/re-add it from the refreshed marketplace using the plugin controls available in your Codex version.
-
-### Claude Desktop Pro/Plus
-
-1. Open **Customize → Plugins**.
-2. Open the menu for the `haravan-product-marketplace` marketplace and choose **Sync** or **Check for updates**.
-3. Open **Haravan Product** and click **Update** if it is available.
-4. Confirm the plugin detail page shows the new version. If it still shows the previous version, return to the marketplace and sync again; ensure the marketplace points to `phunguyenvan-oss/product_plugin` on its default branch.
-5. Optionally enable **Sync automatically** for this marketplace if Claude Desktop offers that setting.
-
-A GitHub push does not guarantee that Claude has synced the marketplace yet. The plugin page can continue to show the last synced version until the marketplace refresh completes.
-
+1. Open **Plugins → Add → Manage Marketplaces**.
+2. Find **haravan-product-marketplace**, click **…**, then **Check for updates**.
+3. Go back to **Plugins**, open **Haravan Product**, and click **Update**.
+4. Check that its version matches the latest version shown in the repository's root README.
