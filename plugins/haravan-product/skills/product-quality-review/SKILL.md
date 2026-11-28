@@ -42,3 +42,7 @@ Product Quality Reviewer can **recommend** readiness but cannot approve business
 
 ## Report
 Coverage scope and tested files, limitations, findings table, dependency impacts, final verdict, required PO/Designer actions, evidence of approval if known.
+
+## Toolkit template reference
+
+Use the [template catalog](../../templates/README.md) to understand the reusable artifact shapes; compare against the target project's own current templates and rules. This package has no dedicated review-report template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

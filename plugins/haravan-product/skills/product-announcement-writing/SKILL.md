@@ -34,3 +34,7 @@ A channel-ready draft, audience and timing fields, source references for factual
 ## Boundaries
 
 Do not announce unapproved roadmap items, promise dates, imply all customers have access, or publish/send externally. Do not substitute this format for Help instructions or a complete release record.
+
+## Toolkit template reference
+
+No product-announcement template is included. Follow the target channel's template, approved copy format, and publication rules. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

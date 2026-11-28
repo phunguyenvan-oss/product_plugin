@@ -43,3 +43,7 @@ Use the target project's template when one is supplied. Otherwise provide:
 - Review status and next owner
 
 Use Mermaid for a compact sitemap when helpful. Apply no fixed limits for page counts, widths, tabs, or hierarchy depth; derive constraints from the target product and its users.
+
+## Toolkit template reference
+
+No dedicated information-architecture template is included. Use the target project's requested format; [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md) is only for documenting feature scope when requested. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

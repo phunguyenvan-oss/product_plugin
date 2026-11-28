@@ -34,3 +34,7 @@ A dated/versioned release-note draft, traceable item list, linked customer resou
 ## Boundaries
 
 Do not infer shipped status from a ticket being closed or a target date. Do not publish/send externally or modify release systems without explicit authorization and a permitted destination workflow. Do not use release notes as a substitute for detailed Help instructions.
+
+## Toolkit template reference
+
+No release-note template is included. Follow the target channel's current release-note structure and publication rules. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

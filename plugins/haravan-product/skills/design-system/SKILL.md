@@ -37,3 +37,7 @@ When a DS ID/token/pattern changes, search manifests and UX specs for every cons
 
 ## Constraints
 Do not install new framework components, generate frontend code under the guise of design standards, assume shared DS across projects, or auto-merge to protected branches.
+
+## Toolkit template reference
+
+No dedicated design-system document template is included. Use the target project's design-system structure and template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

@@ -24,3 +24,7 @@ Coordinate a product request using the context supplied for the current task. Th
 - Do not claim that delegation, review, handoff, publication, or automation occurred without evidence.
 - Ask before expanding scope or modifying artifacts that were not requested and are not required by project instructions.
 - Human owners retain decisions defined by the project. Keep proposed or unreviewed work clearly labeled.
+
+## Toolkit template reference
+
+When asked to define a new reusable workflow, use [WORKFLOW-TEMPLATE.md](../../templates/WORKFLOW-TEMPLATE.md). Existing workflow execution and approval rules still come from the task and target project. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

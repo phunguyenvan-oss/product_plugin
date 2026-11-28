@@ -32,3 +32,7 @@ Test plan with scope and exclusions, `test_id`, US/AC/BR/UX references, layer, p
 
 ## Done criteria
 Every applicable AC mapped to at least one test or explicitly marked `BLOCKED`; no invented Product requirement; untestable ACs escalated.
+
+## Toolkit template reference
+
+No test-case template is included in this plugin. Follow the target project's current test-case template and conventions; see the [template catalog](../../templates/README.md) for other reusable artifacts. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

@@ -3,7 +3,7 @@
 Reusable Product skills, role agents, and declarative workflow references for Codex and Claude. Project-specific repositories, sources, templates, detailed routing, destinations, and approval requirements are supplied by the Product Owner for each task.
 
 
-> **Latest plugin version: v1.0.4**
+> **Latest plugin version: v1.0.5**
 >
 > After updating, confirm Haravan Product shows this version.
 

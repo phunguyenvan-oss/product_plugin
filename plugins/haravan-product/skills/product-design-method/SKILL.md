@@ -36,3 +36,7 @@ Make the output understandable to its next reader. Link to evidence and source r
 - Design-system references are traceable to applicable project artifacts.
 - Accessibility and platform behavior are considered.
 - Assumptions, evidence gaps, and required decisions are visible.
+
+## Toolkit template reference
+
+For requested product artifacts, use [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md), [USER-STORY-TEMPLATE.md](../../templates/USER-STORY-TEMPLATE.md), or [UX-SPEC-TEMPLATE.md](../../templates/UX-SPEC-TEMPLATE.md) as applicable. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

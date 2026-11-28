@@ -98,3 +98,7 @@ After producing a flow, suggest available downstream capabilities (do not imply 
 - **For each screen**: "If requested and available, use a wireframing capability to sketch [Screen Name]"
 - **For detailed specs**: "If available and requested, use a page layout capability with the project Design System"
 - **For the overall structure**: "Use `information-architect` when available to review navigation hierarchy"
+
+## Toolkit template reference
+
+For requested flow documentation, use [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md) for scope and [UX-SPEC-TEMPLATE.md](../../templates/UX-SPEC-TEMPLATE.md) for the interaction contract. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

@@ -72,3 +72,7 @@ Send the coordinator the canonical storage links/IDs, research IDs, evidence ind
 
 ## Do not
 Do not invent competitors' features, claim unknown integration worked, draft approved User Stories from unapproved market claims, or overwrite scope without PM/PO signoff.
+
+## Toolkit template reference
+
+For reusable research outputs, use [RESEARCH-TEMPLATE.md](../../templates/RESEARCH-TEMPLATE.md), [MODULE-RESEARCH-TEMPLATE.md](../../templates/MODULE-RESEARCH-TEMPLATE.md), [PRODUCT-RESEARCH-INDEX-TEMPLATE.md](../../templates/PRODUCT-RESEARCH-INDEX-TEMPLATE.md), [RESEARCH-HANDOFF-TEMPLATE.json](../../templates/RESEARCH-HANDOFF-TEMPLATE.json), and [RESEARCH-REGISTRY-TEMPLATE.tsv](../../templates/RESEARCH-REGISTRY-TEMPLATE.tsv). For an opportunity brief, use [OPPORTUNITY-BRIEF-TEMPLATE.md](../../templates/OPPORTUNITY-BRIEF-TEMPLATE.md). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

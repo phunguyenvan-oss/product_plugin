@@ -35,3 +35,7 @@ A draft or focused update, a source-to-claim trace, and a short list of unresolv
 ## Boundaries
 
 Do not create product rules, approve feature behavior, expose customer-sensitive information, open issues/MRs, commit, publish, or claim an article is live unless the user explicitly requests the applicable action and the destination workflow permits it. Do not assume a particular Help Center CMS or repository.
+
+## Toolkit template reference
+
+No Help Center article template is included. Follow the target Help Center's current article template and voice; do not force an unrelated toolkit template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

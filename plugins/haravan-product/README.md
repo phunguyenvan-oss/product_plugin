@@ -14,6 +14,10 @@ Product skills, role agents, and declarative workflow references for product wor
 
 The package does not encode task-specific Bot IDs, project paths, workflow IDs, private source links, or approval records. Supply those details with each Product request; use the templates as adaptable starting points and follow the target project's instructions.
 
+## Latest version
+
+The current plugin release is **v1.0.5**. Confirm this version after updating.
+
 ## Install
 
 ### Codex CLI/Desktop

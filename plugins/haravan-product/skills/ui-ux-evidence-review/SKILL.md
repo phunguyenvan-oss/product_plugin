@@ -98,3 +98,7 @@ Finding bị bác bỏ cần rationale của reviewer/Designer. Nếu tranh ch�
 - Verdict có scope chính xác; Product Quality Reviewer và human Designer giữ gate riêng.
 
 ## Provenance
+
+## Toolkit template reference
+
+Use [UX-SPEC-TEMPLATE.md](../../templates/UX-SPEC-TEMPLATE.md) and [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md) only as structural references; the target project's approved artifacts remain the review source. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

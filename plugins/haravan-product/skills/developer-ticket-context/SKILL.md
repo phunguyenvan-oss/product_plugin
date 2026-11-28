@@ -39,3 +39,7 @@ A context manifest (in response or workflow record, not necessarily a new repo f
 
 ## Safety
 No writes to Product Specs, no automatic approval, no credential disclosure. Read only files authorized for the assigned project.
+
+## Toolkit template reference
+
+When a reusable repository profile or document adapter is explicitly needed, start from [REPOSITORY-PROFILE-TEMPLATE.yaml](../../templates/REPOSITORY-PROFILE-TEMPLATE.yaml) or [PROJECT-DOC-ADAPTER-TEMPLATE.json](../../templates/PROJECT-DOC-ADAPTER-TEMPLATE.json). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

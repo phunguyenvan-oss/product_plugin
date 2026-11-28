@@ -287,3 +287,7 @@ All new or modified files are draft until PO approval.
 - Developer owns technical implementation.
 
 Requirement Analyst must not make independent UX design decisions or technical architecture decisions.
+
+## Toolkit template reference
+
+For reusable requirements artifacts, use [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md), [BUSINESS-RULES-TEMPLATE.md](../../templates/BUSINESS-RULES-TEMPLATE.md), and [USER-STORY-TEMPLATE.md](../../templates/USER-STORY-TEMPLATE.md). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
