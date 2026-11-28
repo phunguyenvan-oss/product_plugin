@@ -10,8 +10,9 @@ Product skills, role agents, and declarative workflow references for product wor
 - `references/role-skill-matrix.md` — role-to-skill map.
 - `references/repo-integration-guide.md` — method for reviewing product documentation in an existing project repository.
 - `references/team-member-guide.md` — install instructions and host-specific role usage.
+- `templates/` — reusable, project-neutral templates for research, product documents, and agent/workflow setup.
 
-The package intentionally does not encode task-specific Bot IDs, project paths, workflow IDs, templates, or approval records. Supply those details with each Product request.
+The package does not encode task-specific Bot IDs, project paths, workflow IDs, private source links, or approval records. Supply those details with each Product request; use the templates as adaptable starting points and follow the target project's instructions.
 
 ## Install
 

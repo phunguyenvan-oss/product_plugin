@@ -1,0 +1,20 @@
+repository_id: "<repository-id>"
+display_name: "<Repository>"
+owner: "<team>"
+repository_url: "<url>"
+default_branch: "<branch>"
+verified_sha: "<sha>"
+verified_at: "<ISO-8601>"
+instructions: []
+document_root: "<path>"
+document_manifest: "<path>"
+templates: {}
+design_system:
+  root: "<path>"
+  manifest: "<path>"
+research_root: "<path>"
+validation_commands: []
+approval_roles: []
+excluded_paths: []
+status: "DRAFT"
+notes: []

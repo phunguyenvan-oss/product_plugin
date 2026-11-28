@@ -48,6 +48,10 @@ Check that Haravan Product is enabled and shows the expected version. If Codex s
 
 A GitHub push alone does not ensure Claude Desktop has synchronized the marketplace. It may continue showing the last synced version until the refresh completes.
 
+## Templates
+
+Reusable, project-neutral starting points for product research, feature overview, business rules, user stories, UX specifications, opportunities, repository adapters, skills, agents, and workflows are in [the plugin templates folder](plugins/haravan-product/templates/README.md). Replace placeholders only with verified, task-specific information and follow the target project's documented conventions.
+
 ## Use role agents and workflows
 
 The package contains 11 role agents mapped to relevant skills and five workflow patterns. Ask for a role or workflow by name. Workflow YAML is declarative guidance and does not run automatically.

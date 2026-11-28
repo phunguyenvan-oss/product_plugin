@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "handoff_id": "HANDOFF-<RESEARCH-ID>-<PROJECT-ID>",
+  "handoff_status": "DRAFT|PARTIAL|READY|BLOCKED",
+  "blocker_codes": [],
+  "research": {
+    "id": "RESEARCH-<feature>",
+    "path": "<RESEARCH.md>",
+    "status": "DRAFT",
+    "coverage_status": "UNKNOWN",
+    "last_reviewed": "<YYYY-MM-DD>"
+  },
+  "project": {
+    "project_id": "<project-id>",
+    "adapter_id": "<adapter-id>",
+    "adapter_version": 1,
+    "feature_id": "<FEATURE-ID>",
+    "repository_ref": "<branch-or-tag>",
+    "repository_sha": "<resolved-sha>"
+  },
+  "contract": {
+    "template_contract_version": 1,
+    "checked_at": "<YYYY-MM-DDTHH:mm:ss+07:00>",
+    "template_fingerprints": {
+      "overview": "sha256:<hash>",
+      "business_rules": "sha256:<hash>",
+      "user_story": "sha256:<hash>",
+      "ux_spec": "sha256:<hash>"
+    }
+  },
+  "mappings": [
+    {
+      "capability_id": "<CAP-001>",
+      "capability_name": "<Capability>",
+      "research_sections": [
+        "<section-id-or-number>"
+      ],
+      "evidence_ids": [],
+      "evidence_patterns": [],
+      "detail_coverage": {
+        "status": "MISSING",
+        "detail_ids": [],
+        "missing": [
+          "fields",
+          "filters",
+          "tabs",
+          "lists",
+          "states",
+          "actions"
+        ]
+      },
+      "story_ids": [],
+      "br_ids": [],
+      "br_ranges": [],
+      "rule_candidates": [
+        {
+          "candidate_id": "BRC-<CAPABILITY>-001",
+          "disposition": "BR_DRAFT_READY|NEEDS_DECISION|BLOCKED|NOT_A_RULE",
+          "br_id": null,
+          "decision_ids": [],
+          "actor_scope": "<actor, capability, tenant/role scope>",
+          "trigger": "<user/system event>",
+          "preconditions": [
+            "<required state/permission>"
+          ],
+          "expected_behavior": "<observable behavior>",
+          "data_effect": "<create/update/retain/delete/snapshot or UNKNOWN>",
+          "validation_and_exceptions": [
+            "<valid/invalid boundaries, errors, recovery>"
+          ],
+          "evidence_refs": [
+            "<HC-ID direct URL and section>",
+            "<EV/DET/EVD IDs>"
+          ],
+          "notes": "<scope limitation or empty>"
+        }
+      ],
+      "ac_ids": [],
+      "decision_ids": [],
+      "ux_ids": [],
+      "screen_ids": [],
+      "screen_id_patterns": [],
+      "ds_ids": [],
+      "target_paths": [],
+      "mapping_status": "PARTIAL",
+      "result": "REUSE|UPDATE|CREATE|NO_CHANGE|NEEDS_DECISION|BLOCKED",
+      "gaps": [],
+      "ux_flow_ids": [],
+      "cross_source_check_ids": [],
+      "help_article_refs": [
+        {
+          "hc_id": "HC-<CAP>-001",
+          "title": "<official article title>",
+          "direct_url": "<direct article URL>",
+          "sections_or_anchors": [
+            "<heading or #anchor>"
+          ],
+          "mapped_claim_ids": [
+            "CROSS-<CAP>-001",
+            "BRC-<CAP>-001"
+          ],
+          "status": "OFFICIAL_CONFIRMED|OFFICIAL_PARTIAL|CONFLICTING|NOT_FOUND|BLOCKED"
+        }
+      ],
+      "downstream_readiness": {
+        "user_story": "READY_FOR_DRAFT|PARTIAL|BLOCKED",
+        "business_rules": "READY_FOR_DRAFT|PARTIAL|BLOCKED",
+        "ux_spec": "READY_FOR_DRAFT|PARTIAL|BLOCKED",
+        "design_system": "REFERENCE_ONLY|PARTIAL|NOT_APPLICABLE",
+        "blockers": []
+      }
+    }
+  ],
+  "unmapped_research": [],
+  "unmapped_project_artifacts": [],
+  "decisions_needed": [],
+  "validation": {
+    "status": "NOT_RUN",
+    "checked_at": null,
+    "warnings": [],
+    "errors": []
+  },
+  "storage": {
+    "provider": "<TASK-SUPPLIED-PROVIDER>",
+    "root_folder_url": "<PO-provided task-supplied root URL or approved storage location>",
+    "project_folder_url": "<existing-or-created-product-folder-url>",
+    "research_folder_url": "<existing-or-created-module-feature-folder-url>",
+    "operation": "CREATE|UPDATE",
+    "files": [
+      {
+        "artifact_type": "research|handoff|evidence",
+        "title": "<canonical-file-name>",
+        "url": "<storage-file-url>",
+        "file_id": "<storage-file-id>",
+        "operation": "CREATE|UPDATE",
+        "readback_status": "NOT_RUN|PASS|FAIL|BLOCKED"
+      }
+    ],
+    "persistence_status": "NOT_STARTED|PARTIAL|READY|BLOCKED",
+    "last_readback_at": null
+  },
+  "evidence_validation": {
+    "live_experience": {
+      "status": "NOT_RUN|VERIFIED|PARTIAL|BLOCKED",
+      "evidence_ids": []
+    },
+    "official_help": {
+      "status": "NOT_RUN|COMPLETE|PARTIAL|NOT_FOUND|BLOCKED",
+      "article_ids": [],
+      "search_query_ids": [],
+      "articles": [
+        {
+          "hc_id": "HC-<CAP>-001",
+          "title": "<article title>",
+          "direct_url": "<direct article URL>",
+          "relevant_section_or_anchor": "<heading / section / #anchor>",
+          "accessed_at": "<YYYY-MM-DD>"
+        }
+      ]
+    },
+    "cross_source_check": {
+      "status": "NOT_RUN|MATCH|CONFLICT|PARTIAL|BLOCKED",
+      "checks": []
+    }
+  },
+  "downstream": {
+    "consumers": [
+      "product-to-dev",
+      "requirement-to-design"
+    ],
+    "eligible": false,
+    "requires_verified_storage_links_and_readback": true,
+    "requires_human_scope_decision_for_committed_requirements": true,
+    "research_is_evidence_not_approval": true,
+    "eligible_when": [
+      "required research sources checked",
+      "cross-source comparison recorded",
+      "research and handoff saved in the task-supplied location",
+      "saved links reopened and read back",
+      "no unresolved blockers for the requested downstream scope"
+    ]
+  },
+  "readiness_requirements": {
+    "require_live_product_experience": true,
+    "require_related_official_help_search": true,
+    "require_live_help_cross_source_matrix": true,
+    "require_material_conflicts_resolved_or_explicitly_blocked": true,
+    "require_persisted_research_links_and_readback_before_downstream": true,
+    "require_human_scope_decision_before_committed_requirements": true
+  }
+}

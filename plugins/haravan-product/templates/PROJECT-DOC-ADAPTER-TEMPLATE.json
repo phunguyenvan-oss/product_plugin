@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "adapter_id": "<adapter-id>",
+  "adapter_version": 1,
+  "project_id": "<project-id>",
+  "display_name": "<Project name>",
+  "repository": {
+    "root_hint": "<absolute-local-path-or-null>",
+    "url": "<repository-url-or-null>",
+    "default_branch": "<branch-or-UNCONFIRMED>",
+    "audited_ref": "<branch-or-tag>",
+    "audited_sha": "<resolved-sha>",
+    "audited_at": "<YYYY-MM-DD>"
+  },
+  "document_contract": {
+    "profile_version": 1,
+    "root_manifest": "docs/manifest.yaml",
+    "feature_manifest_pattern": "docs/features/{feature_slug}/manifest.yaml",
+    "templates": {
+      "overview": {
+        "path": "docs/templates/feature-overview.md",
+        "artifact_type": "feature_overview",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "business_rules": {
+        "path": "docs/templates/business-rules.md",
+        "artifact_type": "business_rules",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "user_story": {
+        "path": "docs/templates/user-story.md",
+        "artifact_type": "user_story",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "ux_spec": {
+        "path": "docs/templates/ux-spec.md",
+        "artifact_type": "ux_spec",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "design_references": {
+        "path": "docs/templates/design-references.yaml",
+        "artifact_type": "design_references",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      }
+    }
+  },
+  "features": {},
+  "research_aliases": {},
+  "validation_rules": {
+    "fail_on_template_drift": true,
+    "require_root_manifest_registration": true,
+    "require_target_paths": true,
+    "require_story_ids_in_files": true,
+    "require_ux_ids_in_files": true,
+    "require_br_ids_in_files": true,
+    "require_evidence_ids_in_research": true,
+    "require_detail_ids_in_research": true
+  }
+}
