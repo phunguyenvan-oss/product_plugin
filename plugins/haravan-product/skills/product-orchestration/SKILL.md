@@ -11,8 +11,8 @@ Coordinate a product request using the context supplied for the current task. Th
 
 1. Restate the requested outcome and identify the project context that is available.
 2. Read the target project's relevant instructions, source documents, and templates.
-3. Select the smallest useful set of skills or role owners named by the Product Owner or project guidance.
-4. Sequence work based on dependencies in those instructions. If no sequence is supplied, propose one and distinguish the proposal from an approved workflow.
+3. Select the smallest useful set of skills or role agents named by the Product Owner or project guidance.
+4. For multi-step requests, consult the relevant reference in `../../workflows/README.md`; treat it as a manual sequence, then apply project-specific stages supplied for the task. If no sequence is supplied, propose one and label it as a proposal.
 5. Keep research, recommendations, drafts, reviews, and human decisions distinct.
 6. Pause for missing access, source evidence, scope decisions, or approval when the task requires them. State the blocker and the next decision needed.
 7. Before reporting completion, reconcile requested outputs against actual changes and report evidence, assumptions, unresolved items, and review status.

@@ -1,0 +1,59 @@
+schema_version: 1
+name: product-to-dev
+description: Coordinate a product request through relevant requirements, UX, review, and handoff work.
+execution: manual_or_host_coordinated
+context: supplied_for_each_task
+stages:
+  - name: intake
+    role: product-orchestrator
+    skill: product-orchestration
+    purpose: Confirm the requested outcome, target project, scope, sources, and applicable instructions.
+    if_context_missing: pause_and_request_context
+  - name: evidence
+    role: market-researcher
+    skill: market-intelligence
+    when: New product or market evidence is needed.
+    purpose: Gather attributable evidence and report uncertainty.
+  - name: solution_options
+    role: solution-analyst
+    skill: product-design-method
+    when: Scope or solution choices are unresolved and analysis is requested.
+    purpose: Present options and trade-offs to the human decision owner.
+  - name: requirements
+    role: requirement-analyst
+    skill: product-requirements
+    purpose: Draft or update testable requirements using the target project's sources and conventions.
+  - name: ux
+    role: ux-designer
+    skill: product-ux-spec
+    when: The request affects user journeys, interface behavior, or interaction states.
+    purpose: Specify the relevant user flows, behavior, and states.
+  - name: design_system
+    role: design-system-guardian
+    skill: design-system
+    when: The task requires design-system review and an authoritative project source is available.
+    purpose: Check applicable references and report evidence-based gaps.
+  - name: independent_review
+    role: independent-ux-reviewer
+    skill: ui-ux-evidence-review
+    when: Independent UX review is requested or required by task instructions.
+    purpose: Review the identified UX revision and report findings without editing its source.
+  - name: quality_review
+    role: product-quality-reviewer
+    skill: product-quality-review
+    when: Cross-artifact review is requested or required by the project.
+    purpose: Check consistency and traceability for the changed scope.
+  - name: human_review
+    role: task_supplied_review_owner
+    when: Human review or approval is required by the task or project instructions.
+    purpose: Present findings and wait for the authorized decision.
+  - name: handoff
+    role: developer-context-reader
+    skill: developer-ticket-context
+    when: A developer handoff is requested and its source revision is available.
+    purpose: Summarize the task context and link to the relevant source artifacts.
+constraints:
+  - Apply only stages relevant to the request; explain skipped stages when useful.
+  - Research and review do not substitute for human decisions.
+  - Use the target project's actual repository, templates, taxonomy, and handoff process.
+  - This YAML describes a sequence; it does not execute stages automatically.

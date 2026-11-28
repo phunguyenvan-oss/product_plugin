@@ -1,0 +1,39 @@
+schema_version: 1
+name: requirement-to-design
+description: Turn supplied product requirements into UX behavior and targeted reviews.
+execution: manual_or_host_coordinated
+context: supplied_for_each_task
+stages:
+  - name: resolve_context
+    role: product-orchestrator
+    skill: product-orchestration
+    purpose: Locate task-supplied requirements, project instructions, and relevant design-system sources.
+    if_context_missing: pause_and_request_context
+  - name: requirements_check
+    role: requirement-analyst
+    skill: product-requirements
+    purpose: Check that the requested scope is understandable and requirements are traceable.
+  - name: ux_specification
+    role: ux-designer
+    skill: product-ux-spec
+    purpose: Describe the relevant user journeys, interactions, content, and states.
+  - name: design_system_consultation
+    role: design-system-guardian
+    skill: design-system
+    when: A design-system source is relevant and available.
+    purpose: Check documented component and pattern references.
+  - name: review
+    role: independent-ux-reviewer_or_product-quality-reviewer
+    skills:
+      - ui-ux-evidence-review
+      - product-quality-review
+    when: Review is requested or required by task instructions.
+    purpose: Review the relevant artifacts against supplied criteria.
+  - name: human_review
+    role: task_supplied_review_owner
+    when: A human decision is required by the task or project instructions.
+    purpose: Present unresolved decisions and wait for the authorized response.
+constraints:
+  - Use project-supplied requirements, design-system references, terminology, and templates.
+  - Keep proposals distinct from confirmed product behavior.
+  - Do not create unrequested artifacts or claim approval without evidence.

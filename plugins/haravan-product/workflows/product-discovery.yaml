@@ -1,0 +1,35 @@
+schema_version: 1
+name: product-discovery
+description: Gather product and market evidence, frame a problem, and present options for a human decision.
+execution: manual_or_host_coordinated
+context: supplied_for_each_task
+stages:
+  - name: intake
+    role: product-orchestrator
+    skill: product-orchestration
+    purpose: Confirm the requested outcome, target project, available evidence, and unanswered questions.
+    if_context_missing: pause_and_request_context
+  - name: research
+    role: market-researcher
+    skill: market-intelligence
+    when: research_will_help_answer_the_request
+    purpose: Examine authorized product experience and relevant official help sources; collect attributable market evidence when relevant.
+    output: research_summary_with_sources_and_uncertainty
+  - name: frame_options
+    role: solution-analyst
+    skill: product-design-method
+    when: The request needs problem framing or solution options.
+    purpose: Summarize the problem, options, trade-offs, and evidence gaps.
+    output: options_and_open_decisions
+  - name: human_decision
+    role: task_supplied_decision_owner
+    when: A human scope or product decision is required by the task or project instructions.
+    purpose: Record the decision and its scope using the project's convention.
+  - name: next_step
+    role: product-orchestrator
+    skill: product-orchestration
+    purpose: Summarize the evidence, decision state, and suggested next work.
+constraints:
+  - Product research is evidence, not product approval.
+  - Use task-supplied repository, storage, templates, and review requirements.
+  - Do not create project artifacts unless the request and project instructions identify where and how.

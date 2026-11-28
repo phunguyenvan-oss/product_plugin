@@ -1,8 +1,8 @@
 {
   "name": "haravan-product",
   "displayName": "Haravan Product",
-  "version": "1.0.1",
-  "description": "Product skills for product teams.",
+  "version": "1.0.2",
+  "description": "Product skills, role agents, and declarative workflows.",
   "author": {
     "name": "Haravan Product"
   }
