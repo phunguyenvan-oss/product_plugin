@@ -1,0 +1,5 @@
+schema_version: 1
+# Map each stable Design System ID to its canonical artifact path.
+foundations: {}
+components: {}
+patterns: {}

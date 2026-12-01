@@ -1,0 +1,7 @@
+schema_version: 1
+# Feature-level registry connecting UX artifacts to the Design System they consume.
+references:
+  - artifact_id: "<UX-ARTIFACT-ID>"
+    ds_ids: []
+    prototype_url: null
+    verified_urls: []

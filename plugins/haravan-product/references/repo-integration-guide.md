@@ -20,3 +20,16 @@ Use this guide when asked to review a project repository and recommend how its P
 ## Report changes
 
 Before editing, identify the intended files and unresolved decisions. After work, review all changed paths and links, run checks available in the repository when requested or required, and report the results. Mark assumptions, blockers, and human review needs clearly. Do not claim access, validation, approval, merge, or publication without evidence.
+
+## Design System in the docs repository
+
+When reviewing a product-documentation repository, inspect its Design System separately from the feature registry. Some repositories keep a project-level Design System manifest that catalogs foundation, component, and pattern artifacts; each artifact may have its own Markdown contract and lifecycle status.
+
+Also inspect how feature UX specifications declare the Design System IDs they consume. A feature-level design-reference registry may map UX artifact IDs to Design System IDs and optional prototype or verified implementation links. Record the actual fields and paths discovered in the repository profile/adapter.
+
+During integration:
+
+- Capture the Design System root, manifest, artifact directories, ID prefixes, artifact templates, feature-reference template/path pattern, status source, approval owner, and validation rules.
+- Keep the Design System manifest distinct from the root feature manifest when the project does so.
+- When a Design System artifact changes, find all consuming UX specs/reference records, update affected references, and preserve review/approval status.
+- Do not assume every project uses a Design System, impose the Salon paths on another repository, or copy project-specific tokens/IDs/content into this toolkit.

@@ -10,8 +10,32 @@ document_root: "<path>"
 document_manifest: "<path>"
 templates: {}
 design_system:
-  root: "<path>"
-  manifest: "<path>"
+  enabled: "<true|false>"
+  root: "<relative-path-or-null>"
+  manifest: "<relative-path-or-null>"
+  manifest_sections:
+    foundations: "<section-name-or-null>"
+    components: "<section-name-or-null>"
+    patterns: "<section-name-or-null>"
+  artifact_directories:
+    foundations: "<relative-path-or-null>"
+    components: "<relative-path-or-null>"
+    patterns: "<relative-path-or-null>"
+  id_prefixes:
+    foundation: "<prefix-or-null>"
+    component: "<prefix-or-null>"
+    pattern: "<prefix-or-null>"
+  templates:
+    manifest: "<relative-path-or-null>"
+    foundation: "<relative-path-or-null>"
+    component: "<relative-path-or-null>"
+    pattern: "<relative-path-or-null>"
+    feature_references: "<relative-path-or-null>"
+  feature_reference_path_pattern: "<relative-path-pattern-or-null>"
+  feature_reference_fields: []
+  status_source: "<artifact-frontmatter|manifest|both|project-defined>"
+  approval_owner: "<role-or-null>"
+  change_impact_rule: "<how to find and update consuming UX specs>"
 research_root: "<path>"
 validation_commands: []
 approval_roles: []

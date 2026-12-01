@@ -3,7 +3,7 @@
 Reusable Product skills, role agents, and declarative workflow references for Codex and Claude. Project-specific repositories, sources, templates, detailed routing, destinations, and approval requirements are supplied by the Product Owner for each task.
 
 
-> **Latest plugin version: v1.0.5**
+> **Latest plugin version: v1.0.6**
 >
 > After updating, confirm Haravan Product shows this version.
 
@@ -53,7 +53,7 @@ Check that Haravan Product is enabled and shows the expected version. If Codex s
 
 ## Templates
 
-Reusable, project-neutral starting points for product research, feature overview, business rules, user stories, UX specifications, opportunities, repository adapters, skills, agents, and workflows are in [the plugin templates folder](plugins/haravan-product/templates/README.md). Replace placeholders only with verified, task-specific information and follow the target project's documented conventions.
+Reusable, project-neutral starting points for product research, feature overview, business rules, user stories, UX specifications, opportunities, Design System manifests/foundations/components/patterns, repository adapters, skills, agents, and workflows are in [the plugin templates folder](plugins/haravan-product/templates/README.md). Replace placeholders only with verified, task-specific information and follow the target project's documented conventions.
 
 ## Use role agents and workflows
 

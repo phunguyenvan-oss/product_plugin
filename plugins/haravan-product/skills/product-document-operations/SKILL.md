@@ -85,3 +85,7 @@ If repository inaccessible: `BLOCKED` with missing permission/source and only an
 ## Toolkit template reference
 
 Use the [template catalog](../../templates/README.md) to locate a reusable starting point. For repository configuration artifacts, see [REPOSITORY-PROFILE-TEMPLATE.yaml](../../templates/REPOSITORY-PROFILE-TEMPLATE.yaml) and [PROJECT-DOC-ADAPTER-TEMPLATE.json](../../templates/PROJECT-DOC-ADAPTER-TEMPLATE.json). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+
+## Design System repository metadata
+
+When creating or refreshing a repository profile/adapter, record the target project's Design System root and manifest, the foundations/components/patterns locations and templates, ID prefixes, status/approval rules, and feature-level UX reference path/schema. The [repository profile](../../templates/REPOSITORY-PROFILE-TEMPLATE.yaml) and [project document adapter](../../templates/PROJECT-DOC-ADAPTER-TEMPLATE.json) contain fields for this information. Do not infer these paths; inspect the repository first.

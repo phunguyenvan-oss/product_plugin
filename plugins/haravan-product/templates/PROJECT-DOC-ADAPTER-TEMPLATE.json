@@ -42,8 +42,26 @@
         "required_frontmatter": []
       },
       "design_references": {
-        "path": "docs/templates/design-references.yaml",
+        "path": "<relative-path-to-feature-design-references-template>",
         "artifact_type": "design_references",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "design_foundation": {
+        "path": "<relative-path-to-design-foundation-template>",
+        "artifact_type": "design_foundation",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "design_component": {
+        "path": "<relative-path-to-design-component-template>",
+        "artifact_type": "design_component",
+        "sha256": "<sha256>",
+        "required_frontmatter": []
+      },
+      "design_pattern": {
+        "path": "<relative-path-to-design-pattern-template>",
+        "artifact_type": "design_pattern",
         "sha256": "<sha256>",
         "required_frontmatter": []
       }
@@ -60,5 +78,49 @@
     "require_br_ids_in_files": true,
     "require_evidence_ids_in_research": true,
     "require_detail_ids_in_research": true
+  },
+  "design_system": {
+    "enabled": "<true|false>",
+    "root": "<relative-path-or-null>",
+    "manifest": "<relative-path-or-null>",
+    "manifest_sections": [
+      "foundations",
+      "components",
+      "patterns"
+    ],
+    "artifact_directories": {
+      "foundations": "<relative-path-or-null>",
+      "components": "<relative-path-or-null>",
+      "patterns": "<relative-path-or-null>"
+    },
+    "id_prefixes": {
+      "foundation": "<prefix-or-null>",
+      "component": "<prefix-or-null>",
+      "pattern": "<prefix-or-null>"
+    },
+    "templates": {
+      "manifest": "<relative-path-to-design-system-manifest-template-or-null>",
+      "foundation": "<relative-path-to-design-foundation-template-or-null>",
+      "component": "<relative-path-to-design-component-template-or-null>",
+      "pattern": "<relative-path-to-design-pattern-template-or-null>",
+      "feature_references": "<relative-path-to-design-references-template-or-null>"
+    },
+    "feature_references": {
+      "path_pattern": "<relative-path-pattern-or-null>",
+      "fields": [
+        "artifact_id",
+        "ds_ids",
+        "prototype_url",
+        "verified_urls"
+      ],
+      "linking_rule": "Map each UX artifact to the Design System IDs it consumes; record prototype and verified implementation links only when available."
+    },
+    "governance": {
+      "status_source": "<artifact-frontmatter|manifest|both|project-defined>",
+      "approval_owner": "<role-or-null>",
+      "proposal_status": "<project-defined-status-or-null>",
+      "change_impact_rule": "After changing a Design System ID, search feature UX specifications and reference registries for consumers; update affected links and record review status."
+    },
+    "notes": "Discover and record the target project's actual paths and rules. Do not assume this structure or copy another project's tokens, IDs, or artifacts."
   }
 }

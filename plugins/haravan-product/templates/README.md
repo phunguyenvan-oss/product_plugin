@@ -5,6 +5,7 @@ This is a reusable set of product document templates. The Product Owner or targe
 ## Template groups
 
 - **Product documents:** feature overview, business rules, user stories, UX specifications, and opportunity briefs.
+- **Design System:** manifest, foundation, component, pattern, and feature-level design-reference templates.
 - **Research:** product and module research, index, registry, and handoff structures.
 - **Agent configuration:** generic agent, skill, and workflow templates for task-specific setup.
 - **Repository integration:** generic repository profile and documentation adapter templates.

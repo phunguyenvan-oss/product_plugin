@@ -40,4 +40,4 @@ Do not install new framework components, generate frontend code under the guise 
 
 ## Toolkit template reference
 
-No dedicated design-system document template is included. Use the target project's design-system structure and template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+Use the relevant [Design System templates](../../templates/README.md): [manifest](../../templates/DESIGN-SYSTEM-MANIFEST-TEMPLATE.yaml), [foundation](../../templates/DESIGN-FOUNDATION-TEMPLATE.md), [component](../../templates/DESIGN-COMPONENT-TEMPLATE.md), [pattern](../../templates/DESIGN-PATTERN-TEMPLATE.md), and [feature references](../../templates/DESIGN-REFERENCES-TEMPLATE.yaml). If the target project supplies its own templates, use those instead. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
