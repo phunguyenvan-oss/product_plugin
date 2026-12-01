@@ -51,7 +51,7 @@ stages:
     role: developer-context-reader
     skill: developer-ticket-context
     when: A developer handoff is requested and its source revision is available.
-    purpose: Summarize the task context and link to the relevant source artifacts.
+    purpose: Prepare a Dev Handoff using the package template and contract; link approved source artifacts at a pinned Product Docs commit SHA and keep the full specs canonical.
 constraints:
   - Apply only stages relevant to the request; explain skipped stages when useful.
   - Research and review do not substitute for human decisions.

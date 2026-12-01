@@ -291,3 +291,7 @@ Requirement Analyst must not make independent UX design decisions or technical a
 ## Toolkit template reference
 
 For reusable requirements artifacts, use [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md), [BUSINESS-RULES-TEMPLATE.md](../../templates/BUSINESS-RULES-TEMPLATE.md), and [USER-STORY-TEMPLATE.md](../../templates/USER-STORY-TEMPLATE.md). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+
+## Developer Handoff
+
+Create a Dev handoff only when requested and only after the target project's required scope review/approval. Use [DEVELOPER-HANDOFF-TEMPLATE.md](../../templates/DEVELOPER-HANDOFF-TEMPLATE.md) and follow the [Developer Handoff contract](../../references/developer-handoff-contract.md). Keep approved Product documents canonical; link stable IDs and the exact docs repository commit SHA instead of copying the full spec into a ticket.

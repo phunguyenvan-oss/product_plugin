@@ -43,3 +43,7 @@ No writes to Product Specs, no automatic approval, no credential disclosure. Rea
 ## Toolkit template reference
 
 When a reusable repository profile or document adapter is explicitly needed, start from [REPOSITORY-PROFILE-TEMPLATE.yaml](../../templates/REPOSITORY-PROFILE-TEMPLATE.yaml) or [PROJECT-DOC-ADAPTER-TEMPLATE.json](../../templates/PROJECT-DOC-ADAPTER-TEMPLATE.json). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+
+## Developer Handoff
+
+When resolving a developer ticket, apply the [Developer Handoff contract](../../references/developer-handoff-contract.md). Confirm the ticket points to approved Product Docs at an exact repository revision; do not treat the ticket body as a replacement for those canonical documents. If the handoff is missing a pinned revision or has unresolved implementation-blocking decisions, report the gap before providing definitive implementation context.

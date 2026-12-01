@@ -10,7 +10,7 @@
       "name": "haravan-product",
       "source": "./plugins/haravan-product",
       "description": "Product skills, role agents, and declarative workflows.",
-      "version": "1.0.6"
+      "version": "1.0.7"
     }
   ]
 }

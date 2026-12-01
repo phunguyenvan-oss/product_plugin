@@ -28,3 +28,5 @@ Coordinate a product request using the context supplied for the current task. Th
 ## Toolkit template reference
 
 When asked to define a new reusable workflow, use [WORKFLOW-TEMPLATE.md](../../templates/WORKFLOW-TEMPLATE.md). Existing workflow execution and approval rules still come from the task and target project. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+
+When coordinating a Dev handoff, follow the [Developer Handoff contract](../../references/developer-handoff-contract.md) and use [DEVELOPER-HANDOFF-TEMPLATE.md](../../templates/DEVELOPER-HANDOFF-TEMPLATE.md) when a handoff artifact is requested.
