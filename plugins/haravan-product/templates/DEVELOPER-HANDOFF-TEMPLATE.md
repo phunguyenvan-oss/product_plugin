@@ -1,64 +1,40 @@
 # Developer Handoff — <Task or issue title>
 
 > Status: `DRAFT`  
-> Use this template in the target project's designated tracker or handoff location. The target project's instructions define its format, approval flow, and timing. Keep Product Docs as the source of truth; link to them instead of copying the full specification here.
+> Use for work documented in Product Docs. Product Docs are canonical; do not copy their content into this handoff.
 
-## Requested outcome
+## Request
 
-<What delivery outcome is requested and why?>
+- Project / code repository: <project and repository URL>
+- Delivery outcome and reason: <what is requested and why>
+- Scope: <what Dev will deliver>
+- Exclusions: <what is out of scope, or NONE>
 
-## Scope
+## Approved Product Docs revision
 
-### In scope
-- <Capability or behavior, with linked US/AC IDs>
+- Repository: <Product Docs repository URL>
+- Approved commit SHA: <full immutable SHA, or NOT APPROVED>
 
-### Out of scope
-- <Explicit exclusions>
+Use direct links pinned to this commit. Do not link to a branch, `main`, or latest. If a source changes after approval, update the SHA and affected links and request review again.
 
-## Pinned Product sources
+## Product document refs
 
-| Artifact ID | Artifact / relevant section | Status | Product Docs repository | Commit SHA | Direct link at pinned revision |
-|---|---|---|---|---|---|
-| <US/BR/AC/UX/DS ID> | <title and section> | <approved status> | <repository URL/name> | <full commit SHA> | <permalink> |
+List each document Dev needs once. Put its permanent permalink in the Link column, using the approved SHA. Omit unused rows.
 
-Keep the code repository and revision separate when implementation happens in another repository:
+| Type / ID | Relevant section or path | Direct ref link |
+|---|---|---|
+| Feature Manifest | <path> | [Feature Manifest](<permalink at approved SHA>) |
+| Story <US-123> | <relevant section> | [US-123](<permalink at approved SHA>) |
+| Business Rules <BR-123> | <relevant section> | [BR-123](<permalink at approved SHA>) |
+| Acceptance Criteria <AC-123> | <relevant section> | [AC-123](<permalink at approved SHA>) |
+| UX Spec <UX-123> | <relevant section> | [UX-123](<permalink at approved SHA>) |
+| Design System <DS-123> | <relevant section> | [DS-123](<permalink at approved SHA>) |
 
-- Code repository: <repository URL/name>
-- Target branch/ref: <branch, tag, or commit as supplied>
-- Product Docs baseline: <repository + full commit SHA>
+Supporting visual reference: <screen/state and pinned link, if useful>
 
-## Acceptance criteria to implement
+## Review
 
-List the relevant AC IDs and a short implementation pointer. Keep the canonical AC wording in its source document.
-
-- <AC-ID> — <short pointer and link to pinned source>
-
-## UX and Design System references
-
-- UX artifacts and flows: <UX IDs + pinned links>
-- Design System contracts: <DS IDs + pinned links and status>
-- Visual references, if needed: <UX ID; screen/state; viewport; source revision; evidence status; link>
-
-Screenshots and prototypes support the written contract; they do not replace requirements, behavior rules, or Design System sources.
-
-## Dependencies and implementation context
-
-- Dependencies: <linked source or NONE>
-- Relevant project/repository instructions: <path/link and revision>
-- Data, permission, security, or migration considerations already specified in Product sources: <IDs/links or NONE>
-- Validation expectations: <project-defined checks or NONE>
-
-## Open questions and blockers
-
-| Question / blocker | Affected scope | Owner | Next action | Status |
-|---|---|---|---|---|
-| <question or NONE> | <scope> | <role> | <action> | <OPEN/RESOLVED/BLOCKED> |
-
-## Handoff review record
-
-- Prepared by: <name/role>
-- Product scope reviewed by: <reviewer/decision record or PENDING>
-- UX/Design review, if required: <reviewer/decision record or N/A>
-- Approved Product Docs revision: <repository + full commit SHA or NOT APPROVED>
-- Handoff status: <DRAFT/NEEDS_REVIEW/READY/BLOCKED>
-- Date: <YYYY-MM-DD>
+- PO approval: <decision reference, or PENDING>
+- UX / Design approval: <reference, N/A, or PENDING>
+- Handoff status: <DRAFT / NEEDS_REVIEW / READY / BLOCKED>
+- Prepared by / date: <name and role> · <YYYY-MM-DD>
