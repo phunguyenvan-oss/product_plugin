@@ -57,6 +57,6 @@ Reusable, project-neutral starting points for product research, feature overview
 
 Ask Codex or Claude to execute a named workflow. The host agent coordinates the applicable stages, records progress in the host's persistent temporary workspace when available, falling back to `.product-workflow/runs/` in the target project, runs the checks documented by that project, and continues until completion or a required human decision/access gate. Resume a paused run by opening the same project and asking the host to resume it. The temporary run record is deleted after completion or cancellation.
 
-The target repository and required tools must be available to the host. Workflows run while the host session is active; they are not background jobs. The plugin does not grant repository access or human approval.
+The [bundled workflow script](plugins/haravan-product/skills/product-orchestration/scripts/README.md) requires shell access to a Git checkout with Node.js and Git. The target repository and required tools must be available to the host. Workflows run while the host session is active; they are not background jobs. The plugin does not grant repository access or human approval.
 
 See the [team member guide](plugins/haravan-product/references/team-member-guide.md), [workflow execution contract](plugins/haravan-product/references/workflow-execution-contract.md), and [role-to-skill map](plugins/haravan-product/references/role-skill-matrix.md).

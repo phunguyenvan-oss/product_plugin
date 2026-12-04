@@ -9,10 +9,9 @@ This is an interactive, host-driven run. It is not a background service: the tar
 1. Identify the requested outcome and select the closest workflow. Use a single skill directly for a small, single-artifact request.
 2. Read the target repository's agent instructions, README, applicable manifest/adapter, templates, and relevant approved sources before writing.
 3. Confirm project/repository, issue or task identity, current ref and resolved commit SHA, feature identity, requested outputs, destination, and review owner from the request and target repository. Do not copy project-specific values from this plugin.
-4. Check the host's documented persistent temporary workspace for a matching unfinished run. Use it only if the current host can find and write the record and it will remain available to later sessions under the same user/workspace.
-5. If persistent host storage is unavailable, not discoverable across sessions, or the user needs to resume from a different host, store the run in `.product-workflow/runs/<unique-run-id>.md` at the target project root. Do not assume an operating-system temp folder is persistent.
-6. Check the selected location for a matching unfinished run. Resume it when its issue/task and repository match. If multiple records could match, ask which one to resume. If none exists, create a unique run record from [the run-record template](../templates/WORKFLOW-RUN-RECORD-TEMPLATE.md).
-7. Persist the initial run state before performing the first stage. After every stage, persist its status, evidence, output paths, checks, and next action before starting another stage.
+4. Find an existing run in the available storage locations before creating one. Use the [workflow script](../skills/product-orchestration/scripts/README.md) to start or resume it. Report multiple matches and let the user select the run.
+5. Store the initial state before drafting. Checkpoint each completed or skipped stage with evidence. Preserve the current state when a required input, check or decision is missing.
+
 
 ## Execute the loop
 
@@ -36,11 +35,11 @@ Merging, publishing, changing tracker status, or external communication requires
 ## Run-record location and lifecycle
 
 - Prefer the host's documented persistent, writable temporary workspace when it survives and is discoverable by later sessions under the same user/workspace.
-- If that facility is unavailable or a run must be resumed from a different host, use `.product-workflow/runs/<unique-run-id>.md` at the target repository root. Record which location was selected.
+- If that facility is unavailable or a run must be resumed from a different host, use `.product-workflow/runs/<run-id>.json` at the target repository root. Record which location was selected. The script owns the JSON record. Existing Markdown records are legacy notes; reconcile their evidence and obtain any needed approval again before restarting with the script.
 - Store only run state and evidence references, not secrets or unnecessary copies of private source content.
 - Do not stage or commit a project-local temporary run record. It is working state, not a deliverable.
 - Preserve the record while a run is `IN_PROGRESS`, `WAITING_FOR_PO`, or `BLOCKED`, so a later session with access to the same storage can resume it.
-- On successful completion, first return the final summary and preserve any requested validation report in the project's approved location; then delete only this run's temporary record from its selected location.
+- On successful completion, prepare the final summary and preserve any requested validation report in the project's approved location. Run cleanup before sending the final reply and report its actual outcome.
 - When the user cancels a run, delete only that run's temporary record and leave product artifacts untouched unless the user asks to revert them.
 - Never bulk-delete run records. For stale records, report the run ID and ask the owner whether to resume or discard it.
 

@@ -1,6 +1,6 @@
-# Workflow run record
+# Workflow run notes
 
-> Temporary working state only. Prefer the host's documented persistent temporary workspace when it survives across sessions. If that is unavailable or cross-host resume is required, use `.product-workflow/runs/<unique-run-id>.md` in the target project. Do not stage or commit a project-local record. Delete this record after successful completion or when the user cancels.
+> Optional human-readable notes. The workflow script manages the actual run state as JSON. Use this template to read or reconcile older Markdown records. Prefer the host's documented persistent temporary workspace when it survives across sessions. If that is unavailable or cross-host resume is required, use `.product-workflow/runs/<unique-run-id>.md` in the target project. Do not stage or commit a project-local record. Retain or remove these notes according to the target project's process.
 
 ## Run identity
 

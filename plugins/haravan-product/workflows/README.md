@@ -14,7 +14,7 @@ These workflow definitions are executed by the host agent. Codex or Claude coord
 
 Ask Codex or Claude to execute a workflow by name and provide task context it cannot discover from the open repository. The host agent reads the target project's instructions, resolves source revisions, taxonomy, templates, destination, and review process, then executes applicable stages continuously.
 
-The agent prefers the host's documented persistent temporary workspace for run state if it survives across sessions and is discoverable. Otherwise it uses `.product-workflow/runs/<unique-run-id>.md` in the target repo. It updates state after each stage, resumes after interruption, invokes checks documented by the target project, and deletes the record after completion or cancellation.
+The agent prefers the host's documented persistent temporary workspace for run state if it survives across sessions and is discoverable. Otherwise it uses `.product-workflow/runs/<run-id>.json` in the target repo. It updates state after each stage, resumes after interruption, invokes checks documented by the target project, and deletes the record after completion or cancellation.
 
 The agent pauses only for missing essential context/access, unresolved product decisions, required human approval, or a permission prompt. The target repo and necessary tools must be available to the host. Execution occurs while the host agent is active; it is not a background job.
 

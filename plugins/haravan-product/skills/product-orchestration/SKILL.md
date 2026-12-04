@@ -12,10 +12,9 @@ Codex or Claude is the workflow engine for the current task. Execute the selecte
 1. Identify the requested outcome and choose the closest workflow under `../../workflows/`. Use a single skill directly for a small task.
 2. Read the target project's agent instructions, README, manifest/adapter when present, applicable templates, and relevant approved sources.
 3. Resolve repository, branch/ref and full commit SHA, project/feature/issue identity, requested outputs, destination, and review owner. Never invent missing values.
-4. First check the host's documented persistent temporary workspace for a matching unfinished run. Use it only when the host can find and write the record and it survives into later sessions for the same user/workspace.
-5. If that storage is unavailable, not discoverable after a new session, or the run needs to resume from a different host, use `.product-workflow/runs/<unique-run-id>.md` at the target repository root.
-6. Look for a matching unfinished run in the selected location. Resume it. If multiple records plausibly match, ask which to resume. Otherwise create a unique run record from `../../templates/WORKFLOW-RUN-RECORD-TEMPLATE.md`.
-7. Record the chosen storage type and location. Persist initial state before the first stage and update the record after every stage before proceeding.
+4. Use the [workflow script](scripts/README.md) to start or resume a run. Look for an existing record in the accessible host and project storage locations before starting. Prefer persistent host storage for new runs, with repository storage as fallback. Return the run ID and selected storage reference on pause.
+5. Use the script to validate, checkpoint stages in order, record the actual authorized PO decision, and clean up the selected run. Keep the same workflow, task ID, checkout and storage on resume.
+
 
 ## Execute continuously
 
@@ -27,7 +26,7 @@ Pause only when essential project context, source access, permissions, scope dec
 
 ## State and cleanup
 
-Follow [the host-driven workflow execution contract](../../references/workflow-execution-contract.md). Prefer documented persistent host temporary storage; use the project-local path only as fallback. Never stage or commit a project-local run record. Keep it while in progress, blocked, or awaiting PO input. On successful completion, report outputs and actual check results, preserve any separately requested permanent report in its approved location, then delete only this run record from its selected location. On explicit cancellation, delete only that record and do not revert product artifacts unless requested.
+Follow [the workflow execution contract](../../references/workflow-execution-contract.md) and [script guide](scripts/README.md). If Node.js, Git, or a shell with checkout access is unavailable, report the missing capability. Any draft prepared in that session stays unvalidated by the workflow script.
 
 The run is host-driven while the Codex/Claude session is active; it is not a background job. The repository must be available with required host tools and permissions. A plugin skill does not grant access.
 

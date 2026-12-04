@@ -42,4 +42,6 @@ After successful completion, the agent reports the deliverables and check result
 
 ## Host execution limits
 
+The [workflow script](../skills/product-orchestration/scripts/README.md) needs Node.js, Git, and shell access to the same checkout. Use a Codex or Claude workspace that exposes these tools and can read and write the selected run storage. Skill access alone does not establish shell or checkout access.
+
 The agent can coordinate stages only while the host session is active and has access to the target repository and required tools. It is not a background service. The plugin does not grant repository permissions, approve product decisions, or authorize merge/publication actions.
