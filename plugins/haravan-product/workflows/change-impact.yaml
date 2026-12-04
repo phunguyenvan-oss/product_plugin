@@ -1,7 +1,8 @@
 schema_version: 1
 name: change-impact
 description: Identify downstream artifacts or consumers affected by a specified product change.
-execution: manual_or_host_coordinated
+execution: host_agent_loop
+run_state_path: .product-workflow/runs/<unique-run-id>.md
 context: supplied_for_each_task
 stages:
   - name: identify_change
@@ -9,6 +10,7 @@ stages:
     skill: product-orchestration
     purpose: Confirm the changed source, revision, requested scope, and target project.
     if_context_missing: pause_and_request_context
+    output: pinned_change_context
   - name: discover_consumers
     role: developer-context-reader
     skill: product-document-operations
@@ -18,21 +20,27 @@ stages:
     role: solution-analyst
     skill: product-design-method
     purpose: Explain likely behavioral, UX, content, and delivery impacts; separate evidence from inference.
+    output: evidence_based_impact_assessment
   - name: update_requested_artifacts
     role: relevant_project_role
     skill: relevant_skill_from_plugin
     when: The task authorizes updates and the owning role is identified.
     purpose: Update only the artifacts in scope using project conventions.
+    output: authorized_updates_or_skip_reason
   - name: targeted_review
     role: product-quality-reviewer
     skill: product-quality-review
     when: Review is requested or required by project instructions.
     purpose: Recheck changed artifacts and affected references.
+    output: findings_and_verdict
   - name: report
     role: product-orchestrator
     skill: product-orchestration
     purpose: Report affected items, changes, remaining questions, and review status.
+    output: impact_and_actions_summary
 constraints:
   - Do not modify downstream content outside the authorized scope.
   - Ask the human owner when the impact requires a product decision.
   - Do not claim that all consumers were found unless the search scope is clear.
+  - Persist run state before the first stage and after every stage; resume without repeating unchanged completed work.
+  - Delete only this run record after successful completion or explicit cancellation.

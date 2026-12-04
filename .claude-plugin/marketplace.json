@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "haravan-product-marketplace",
-  "description": "Product skills, role agents, and declarative workflows for Claude hosts.",
+  "description": "Product skills, role agents, and host-executed workflows for Claude hosts.",
   "owner": {
     "name": "Haravan Product"
   },
@@ -9,8 +9,8 @@
     {
       "name": "haravan-product",
       "source": "./plugins/haravan-product",
-      "description": "Product skills, role agents, and declarative workflows.",
-      "version": "1.0.8"
+      "description": "Product skills, role agents, and host-executed workflows.",
+      "version": "1.0.9"
     }
   ]
 }

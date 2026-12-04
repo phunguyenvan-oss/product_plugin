@@ -1,7 +1,8 @@
 schema_version: 1
 name: product-discovery
 description: Gather product and market evidence, frame a problem, and present options for a human decision.
-execution: manual_or_host_coordinated
+execution: host_agent_loop
+run_state_path: .product-workflow/runs/<unique-run-id>.md
 context: supplied_for_each_task
 stages:
   - name: intake
@@ -9,6 +10,7 @@ stages:
     skill: product-orchestration
     purpose: Confirm the requested outcome, target project, available evidence, and unanswered questions.
     if_context_missing: pause_and_request_context
+    output: confirmed_task_context
   - name: research
     role: market-researcher
     skill: market-intelligence
@@ -25,11 +27,15 @@ stages:
     role: task_supplied_decision_owner
     when: A human scope or product decision is required by the task or project instructions.
     purpose: Record the decision and its scope using the project's convention.
+    output: recorded_decision_or_waiting_gate
   - name: next_step
     role: product-orchestrator
     skill: product-orchestration
     purpose: Summarize the evidence, decision state, and suggested next work.
+    output: evidence_decision_and_next_step_summary
 constraints:
   - Product research is evidence, not product approval.
   - Use task-supplied repository, storage, templates, and review requirements.
   - Do not create project artifacts unless the request and project instructions identify where and how.
+  - Persist run state before the first stage and after every stage; resume without repeating unchanged completed work.
+  - Delete only this run record after successful completion or explicit cancellation.

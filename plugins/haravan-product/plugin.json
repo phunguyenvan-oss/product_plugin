@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "haravan-product",
-  "version": "1.0.8",
-  "description": "Product skills, role agents, and declarative workflows.",
+  "version": "1.0.9",
+  "description": "Product skills, role agents, and host-executed workflows.",
   "author": {
     "name": "Haravan Product"
   },
@@ -11,11 +11,11 @@
       "interface": {
         "displayName": "Haravan Product",
         "shortDescription": "Product skills and agents",
-        "longDescription": "Product skills and guidance for role-based product work. Role agent files target hosts that support native subagents.",
+        "longDescription": "Product skills and workflows executed by the Codex or Claude host agent, with resumable run state and repository checks.",
         "developerName": "Haravan Product",
         "category": "Productivity",
         "capabilities": [],
-        "defaultPrompt": "Use relevant product skills. Follow the target project instructions and task-specific approval requirements. Workflow files are declarative guidance, not automatic execution."
+        "defaultPrompt": "Execute relevant product workflows using the host's available tools. Follow target project instructions, persist and resume run state, run documented checks, and wait for required human decisions. Workflow execution is host-driven and not a background service."
       }
     }
   }

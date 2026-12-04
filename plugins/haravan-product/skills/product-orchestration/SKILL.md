@@ -1,32 +1,44 @@
 ---
 name: product-orchestration
-description: Coordinate product work across relevant skills and human decision points. Use for multi-step requests, cross-document changes, or work that requires sequencing and review.
+description: Coordinate and execute product work across relevant skills, workflow stages, checks, and human decision points. Use for multi-step requests, cross-document changes, or work requiring sequencing and review.
 ---
 
 # Product Orchestration
 
-Coordinate a product request using the context supplied for the current task. The request and selected project instructions define the project, repository, source of truth, available roles and skills, artifact locations, workflow, and approval requirements. Do not import a team map, workflow ID, repository rule, or approval state from this plugin.
+Codex or Claude is the workflow engine for the current task. Execute the selected workflow using the tools available in the host; do not merely explain the workflow or stop after drafting. The target project instructions define the project, repository, source of truth, roles, artifact locations, checks, and approval requirements. Do not import project-specific values from this plugin.
 
-## Route the request
+## Start or resume
 
-1. Restate the requested outcome and identify the project context that is available.
-2. Read the target project's relevant instructions, source documents, and templates.
-3. Select the smallest useful set of skills or role agents named by the Product Owner or project guidance.
-4. For multi-step requests, consult the relevant reference in `../../workflows/README.md`; treat it as a manual sequence, then apply project-specific stages supplied for the task. If no sequence is supplied, propose one and label it as a proposal.
-5. Keep research, recommendations, drafts, reviews, and human decisions distinct.
-6. Pause for missing access, source evidence, scope decisions, or approval when the task requires them. State the blocker and the next decision needed.
-7. Before reporting completion, reconcile requested outputs against actual changes and report evidence, assumptions, unresolved items, and review status.
+1. Identify the requested outcome and choose the closest workflow under `../../workflows/`. Use a single skill directly for a small task.
+2. Read the target project's agent instructions, README, manifest/adapter when present, applicable templates, and relevant approved sources.
+3. Resolve repository, branch/ref and full commit SHA, project/feature/issue identity, requested outputs, destination, and review owner. Never invent missing values.
+4. Look for a matching unfinished run under `.product-workflow/runs/` at the target repository root. Resume the matching run. If there are multiple plausible records, ask which to resume. Otherwise create a unique run record using `../../templates/WORKFLOW-RUN-RECORD-TEMPLATE.md`.
+5. Write the initial state before the first stage. Update the record after every stage before proceeding.
+
+## Execute continuously
+
+For every applicable stage, perform the mapped role/skill, save only authorized artifacts, run the checks documented by the target project for the changed artifact types, record actual evidence and results, and proceed to the next stage. Skip irrelevant stages with a reason. If a check fails, fix within scope and rerun it. Do not ask the user whether to continue after each stage.
+
+Use native subagents only if the current host supports them and the task benefits from delegation. Otherwise perform the role perspectives sequentially in the same agent. Never claim delegation that did not occur.
+
+Pause only when essential project context, source access, permissions, scope decisions, or required human approval are missing, or a required check cannot be run safely. Record the exact question/blocker and next action, then report that the run can resume. When the authorized human responds, continue from the gate without repeating completed stages unless their inputs changed.
+
+## State and cleanup
+
+Follow [the host-driven workflow execution contract](../../references/workflow-execution-contract.md). Save temporary progress to `.product-workflow/runs/<unique-run-id>.md` in the target repo. Never stage or commit the run record. Keep it while in progress, blocked, or awaiting PO input. On successful completion, report outputs and actual check results, preserve any separately requested permanent report in its approved location, then delete only this run record. On explicit cancellation, delete only that record and do not revert product artifacts unless requested.
+
+The run is host-driven while the Codex/Claude session is active; it is not a background job. The repository must be available with required host tools and permissions. A plugin skill does not grant access.
 
 ## Guardrails
 
-- A skill or workflow description does not grant system access, write permission, or approval authority.
-- Do not invent project identity, business rules, ownership, destinations, workflow states, or approval records.
-- Do not claim that delegation, review, handoff, publication, or automation occurred without evidence.
-- Ask before expanding scope or modifying artifacts that were not requested and are not required by project instructions.
-- Human owners retain decisions defined by the project. Keep proposed or unreviewed work clearly labeled.
+- Keep research, recommendations, drafts, reviews, and human decisions distinct.
+- Do not invent product identity, business rules, ownership, destinations, workflow states, or approval records.
+- Do not claim review, approval, handoff, publication, merge, or completed checks without evidence.
+- Ask before expanding scope or modifying artifacts not requested and not required by project instructions.
+- Human owners retain decisions assigned to them by the target project.
 
 ## Toolkit template reference
 
-When asked to define a new reusable workflow, use [WORKFLOW-TEMPLATE.md](../../templates/WORKFLOW-TEMPLATE.md). Existing workflow execution and approval rules still come from the task and target project. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+When asked to define a new reusable workflow, use [WORKFLOW-TEMPLATE.md](../../templates/WORKFLOW-TEMPLATE.md). Existing workflow execution and approval rules still come from the task and target project. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md).
 
 When coordinating a Dev handoff, follow the [Developer Handoff contract](../../references/developer-handoff-contract.md) and use [DEVELOPER-HANDOFF-TEMPLATE.md](../../templates/DEVELOPER-HANDOFF-TEMPLATE.md) when a handoff artifact is requested.

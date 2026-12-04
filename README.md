@@ -1,9 +1,8 @@
 # Haravan Product plugin
 
-Reusable Product skills, role agents, and declarative workflow references for Codex and Claude. Project-specific repositories, sources, templates, detailed routing, destinations, and approval requirements are supplied by the Product Owner for each task.
+Reusable Product skills, role agents, and workflow definitions for Codex and Claude. Project-specific repositories, sources, detailed routing, destinations, and approval requirements are supplied by the Product Owner or target project instructions for each task.
 
-
-> **Latest plugin version: v1.0.8**
+> **Latest plugin version: v1.0.9**
 >
 > After updating, confirm Haravan Product shows this version.
 
@@ -50,13 +49,14 @@ Check that Haravan Product is enabled and shows the expected version. If Codex s
 3. Go back to **Plugins**, open **Haravan Product**, and click **Update**.
 4. Confirm the plugin shows the latest version listed at the top of this README.
 
-
 ## Templates
 
-Reusable, project-neutral starting points for product research, feature overview, business rules, user stories, UX specifications, opportunities, Design System manifests/foundations/components/patterns, Developer Handoff, repository adapters, skills, agents, and workflows are in [the plugin templates folder](plugins/haravan-product/templates/README.md). Replace placeholders only with verified, task-specific information and follow the target project's documented conventions.
+Reusable, project-neutral starting points for product research, feature overview, business rules, user stories, UX specifications, opportunities, Design System manifests/foundations/components/patterns, Developer Handoff, repository adapters, skills, agents, workflows, and temporary workflow run state are in [the plugin templates folder](plugins/haravan-product/templates/README.md).
 
-## Use role agents and workflows
+## Execute workflows
 
-The package contains 11 role agents mapped to relevant skills and five workflow patterns. Ask for a role or workflow by name. Workflow YAML is declarative guidance and does not run automatically.
+Ask Codex or Claude to execute a named workflow. The host agent coordinates the applicable stages, records progress in `.product-workflow/runs/` in the target project, runs the checks documented by that project, and continues until completion or a required human decision/access gate. Resume a paused run by opening the same project and asking the host to resume it. The temporary run record is deleted after completion or cancellation.
 
-See the [team member guide](plugins/haravan-product/references/team-member-guide.md) and [role-to-skill map](plugins/haravan-product/references/role-skill-matrix.md).
+The target repository and required tools must be available to the host. Workflows run while the host session is active; they are not background jobs. The plugin does not grant repository access or human approval.
+
+See the [team member guide](plugins/haravan-product/references/team-member-guide.md), [workflow execution contract](plugins/haravan-product/references/workflow-execution-contract.md), and [role-to-skill map](plugins/haravan-product/references/role-skill-matrix.md).
