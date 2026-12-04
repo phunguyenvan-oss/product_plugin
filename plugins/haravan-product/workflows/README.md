@@ -1,6 +1,6 @@
 # Product workflows
 
-These workflow definitions are executed by the host agent. Codex or Claude coordinates the applicable skills and roles, keeps a resumable run record in the target project, runs its documented checks, and reports evidence. No separate MCP workflow service is required.
+These workflow definitions are executed by the host agent. Codex or Claude coordinates applicable skills and roles, records progress, runs repository-defined checks, and reports evidence. No separate MCP workflow service is required.
 
 | Workflow | Use when | Core outcome |
 |---|---|---|
@@ -12,12 +12,10 @@ These workflow definitions are executed by the host agent. Codex or Claude coord
 
 ## Run a workflow
 
-Ask Codex or Claude to execute a workflow by name and provide the task context it cannot discover from the open repository. The host agent must read the target project's own instructions and resolve its source revisions, taxonomy, templates, destination, and review process before making changes.
+Ask Codex or Claude to execute a workflow by name and provide task context it cannot discover from the open repository. The host agent reads the target project's instructions, resolves source revisions, taxonomy, templates, destination, and review process, then executes applicable stages continuously.
 
-The agent executes applicable stages continuously in the current host session. It records progress after each stage in `.product-workflow/runs/<unique-run-id>.md`, resumes that record after interruption, invokes checks documented by the target project, and deletes the temporary record after completion or cancellation. It pauses only for missing essential context/access, unresolved product decisions, required human approval, or a required permission prompt.
+The agent prefers the host's documented persistent temporary workspace for run state if it survives across sessions and is discoverable. Otherwise it uses `.product-workflow/runs/<unique-run-id>.md` in the target repo. It updates state after each stage, resumes after interruption, invokes checks documented by the target project, and deletes the record after completion or cancellation.
 
-## Host requirements and limits
+The agent pauses only for missing essential context/access, unresolved product decisions, required human approval, or a permission prompt. The target repo and necessary tools must be available to the host. Execution occurs while the host agent is active; it is not a background job.
 
-The target repository must be available to the host agent and the host must have the necessary file, terminal, browser, or connector tools and permissions. Codex and Claude Desktop chat may not expose native subagents; in that case the host agent performs the mapped roles sequentially. Workflow execution runs while the host agent is active. It is not a background job and does not continue after the session ends without a later resume request.
-
-Project identity, sources, repository, terminology, templates, storage, sequence, destinations, and human review requirements come from the Product Owner or target project instructions. This plugin does not grant access, permission, or approval.
+Project identity, sources, repository, terminology, templates, storage, sequence, destinations, and review requirements come from the Product Owner or target project instructions. This plugin does not grant access, permission, or approval.

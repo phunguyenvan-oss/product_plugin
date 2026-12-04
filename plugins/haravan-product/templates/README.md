@@ -8,7 +8,7 @@ This is a reusable set of product document templates. The Product Owner or targe
 - **Design System:** manifest, foundation, component, pattern, and feature-level design-reference templates.
 - **Research:** product and module research, index, registry, and handoff structures.
 - **Agent configuration:** generic agent, skill, and workflow templates for task-specific setup.
-- **Workflow execution:** a transient run record for resumable state in the target project. It is deleted after completion or cancellation.
+- **Workflow execution:** a transient run record for resumable state. Prefer persistent host temporary storage; use the target project only as fallback. Delete the record after completion or cancellation.
 - **Repository integration:** generic repository profile and documentation adapter templates.
 
 ## Use
@@ -18,6 +18,6 @@ This is a reusable set of product document templates. The Product Owner or targe
 3. For product research, use sources and storage destinations specified for the current task. If required access or context is missing, ask the Product Owner.
 4. Replace placeholders only with verified information. Do not treat a template as approved content.
 5. Adapt a template when project conventions require it; do not copy a parallel structure into the project by default.
-6. For multi-step workflows, follow the workflow execution contract and keep the run record out of canonical docs and commits.
+6. For multi-step workflows, follow the workflow execution contract and keep the run record out of canonical docs and commits; prefer persistent host storage and use the project repo only as fallback.
 
 Project-specific template sources or variants must be supplied with the task. This package does not embed private source links or project-specific configurations.

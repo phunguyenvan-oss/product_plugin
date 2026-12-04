@@ -34,10 +34,12 @@ Example:
 
 ## Resume, cancel, and cleanup
 
-Run state is stored in `.product-workflow/runs/` at the target project root. If a session ends, reopen the same project and say **resume the Product workflow**. The agent reads the matching run record and continues from the last completed stage. Say **cancel run <run-id>** to discard that run record; product documents are left as-is unless reverting them is requested.
+The agent first uses its documented persistent temporary workspace when it is writable, survives across sessions, and can be rediscovered later. If the host has no such storage, or the run must resume from another host, state is stored in `.product-workflow/runs/` at the target project root. The run record identifies which location it uses.
+
+If a session ends, reopen the same host/workspace and say **resume the Product workflow**. The agent reads the matching record and continues from the last completed stage. Say **cancel run <run-id>** to discard that run record; product documents are left as-is unless reverting them is requested.
 
 After successful completion, the agent reports the deliverables and check results, then deletes only its temporary run record. Records waiting for PO input or blocked by access remain available for resume.
 
 ## Host execution limits
 
-The agent can automatically coordinate stages only while the host session is active and has access to the target repository and required tools. It is not a background service. The plugin does not grant repository permissions, approve product decisions, or authorize merge/publication actions.
+The agent can coordinate stages only while the host session is active and has access to the target repository and required tools. It is not a background service. The plugin does not grant repository permissions, approve product decisions, or authorize merge/publication actions.

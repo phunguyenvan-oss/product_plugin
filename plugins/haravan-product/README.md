@@ -21,7 +21,7 @@ The current plugin release is **v1.0.9**. Confirm this version after updating.
 
 ## Execute workflows
 
-Ask Codex or Claude to execute a workflow by name. The host agent coordinates its stages, writes a resumable run record under `.product-workflow/runs/` in the target repository, runs checks documented by that repository, and continues through all applicable steps. It pauses only for missing essential access/context, unresolved product decisions, or a required human approval.
+Ask Codex or Claude to execute a workflow by name. The host agent coordinates its stages, writes a resumable run record in persistent host temporary storage when available, falling back to `.product-workflow/runs/` in the target repository, runs checks documented by that repository, and continues through all applicable steps. It pauses only for missing essential access/context, unresolved product decisions, or a required human approval.
 
 The target repository and tools must be available to the host session. This is not background execution. The temporary record is not staged or committed and is deleted after successful completion or cancellation.
 

@@ -55,7 +55,7 @@ Reusable, project-neutral starting points for product research, feature overview
 
 ## Execute workflows
 
-Ask Codex or Claude to execute a named workflow. The host agent coordinates the applicable stages, records progress in `.product-workflow/runs/` in the target project, runs the checks documented by that project, and continues until completion or a required human decision/access gate. Resume a paused run by opening the same project and asking the host to resume it. The temporary run record is deleted after completion or cancellation.
+Ask Codex or Claude to execute a named workflow. The host agent coordinates the applicable stages, records progress in the host's persistent temporary workspace when available, falling back to `.product-workflow/runs/` in the target project, runs the checks documented by that project, and continues until completion or a required human decision/access gate. Resume a paused run by opening the same project and asking the host to resume it. The temporary run record is deleted after completion or cancellation.
 
 The target repository and required tools must be available to the host. Workflows run while the host session is active; they are not background jobs. The plugin does not grant repository access or human approval.
 

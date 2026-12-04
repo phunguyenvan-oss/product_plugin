@@ -1,12 +1,14 @@
 # Workflow run record
 
-> Temporary working state only. Keep this file under `.product-workflow/runs/`; do not stage or commit it. Delete this record after successful completion or when the user cancels the run.
+> Temporary working state only. Prefer the host's documented persistent temporary workspace when it survives across sessions. If that is unavailable or cross-host resume is required, use `.product-workflow/runs/<unique-run-id>.md` in the target project. Do not stage or commit a project-local record. Delete this record after successful completion or when the user cancels.
 
 ## Run identity
 
 - Run ID: <unique-run-id>
 - Workflow: <workflow-name>
 - Status: IN_PROGRESS | WAITING_FOR_PO | BLOCKED
+- State storage: HOST_PERSISTENT_TEMPORARY_WORKSPACE | PROJECT_REPO_FALLBACK
+- State location: <resolved path or storage reference>
 - Project / repository: <project-and-repository>
 - Issue / task: <issue-id-or-task-reference>
 - Feature: <confirmed-feature-id-or-NONE>
@@ -54,4 +56,4 @@ Allowed stage statuses: PENDING, IN_PROGRESS, COMPLETED, SKIPPED, WAITING_FOR_PO
 
 - Final response delivered: <timestamp or PENDING>
 - Permanent report saved at approved path: <path or NONE>
-- Temporary record deleted: <timestamp or PENDING>
+- Temporary record deleted from selected location: <timestamp or PENDING>

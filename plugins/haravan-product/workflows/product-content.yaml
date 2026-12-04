@@ -2,7 +2,7 @@ schema_version: 1
 name: product-content
 description: Draft or update customer-facing Help articles, announcements, or release notes from verified inputs.
 execution: host_agent_loop
-run_state_path: .product-workflow/runs/<unique-run-id>.md
+run_state_location: host_persistent_temporary_workspace_preferred_project_repo_fallback
 context: supplied_for_each_task
 content_types:
   help_article: help-article-writing

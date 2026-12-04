@@ -32,7 +32,7 @@ scope: "UNIVERSAL"
 <Human-owned decisions and resume behavior>
 
 ## State and recovery
-- Run-record path: `.product-workflow/runs/<unique-run-id>.md`
+- Run-record location: host's documented persistent temporary workspace when cross-session persistence is available; otherwise `.product-workflow/runs/<unique-run-id>.md` in the target repo
 - Persist state: before first stage and after every stage.
 - Resume: continue from the last completed stage; do not repeat unchanged completed work.
 - Failure: record error/evidence; fix in scope or mark BLOCKED.
