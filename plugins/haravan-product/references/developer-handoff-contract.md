@@ -23,6 +23,10 @@ For screenshots/prototypes, include only references that clarify the assigned ch
 
 Keep unresolved questions visible with an owner and next action. A ticket with a material unresolved decision is not fully ready for implementation; unaffected scope may be separated only when the project owner approves that split.
 
+## Child tasks and rolling delivery
+
+When the handoff covers more than one independently testable flow, include the proposed child-task breakdown and delivery order in the handoff. After the handoff is `READY`, split, deliver, test on sample data, label passed child tasks, and report ambiguous test cases to the PO according to the [Dev + QC delivery contract](dev-qc-delivery-contract.md) and the `dev-qc-delivery` workflow.
+
 ## Work-tracker actions and lifecycle
 
 Use the target project's designated tracker and create/update an issue only when the task explicitly requests that action and the agent has authorized access. Follow project-specific sequencing: some projects create the issue after approved Product Docs are merged; others use an existing ticket. Never assume the tracker, issue type, or sequence.

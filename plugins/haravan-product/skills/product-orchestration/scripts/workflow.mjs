@@ -5,6 +5,7 @@ import { spawnSync, execFileSync } from 'node:child_process';
 
 const workflows = new Set([
   'product-discovery', 'requirement-to-design', 'product-to-dev', 'change-impact', 'product-content',
+  'dev-qc-delivery',
 ]);
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const fail = message => { throw new Error(message); };

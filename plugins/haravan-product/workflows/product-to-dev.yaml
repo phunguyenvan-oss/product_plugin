@@ -61,7 +61,7 @@ stages:
     role: developer-context-reader
     skill: developer-ticket-context
     when: A developer handoff is requested and its source revision is available.
-    purpose: Prepare a Dev Handoff using the package template and contract; link approved source artifacts at a pinned Product Docs commit SHA and keep the full specs canonical.
+    purpose: Prepare a Dev Handoff using the package template and contract; link approved source artifacts at a pinned Product Docs commit SHA and keep the full specs canonical. When the scope has several flows, propose the child-task breakdown and delivery order in the handoff.
     output: pinned_developer_handoff
   - name: final_validation
     role: product-quality-reviewer

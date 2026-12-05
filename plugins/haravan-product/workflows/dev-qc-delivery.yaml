@@ -1,0 +1,48 @@
+schema_version: 1
+name: dev-qc-delivery
+description: Deliver one child task of a READY developer handoff through Dev implementation, QC testing on sample data, a Passed label on child tasks, and a PO report of ambiguous test cases.
+execution: host_agent_loop
+run_state_location: host_persistent_temporary_workspace_preferred_project_repo_fallback
+context: supplied_for_each_task
+stages:
+  - name: breakdown
+    role: dev-qc-coordinator
+    skill: dev-qc-delivery
+    purpose: Confirm the READY parent handoff and its child-task breakdown and delivery order; create the breakdown when it is missing and the task authorizes it, then select the next child task in order.
+    if_context_missing: pause_and_request_context
+    output: ordered_child_tasks_and_selected_task
+  - name: sample_data
+    role: dev-qc-coordinator
+    skill: dev-qc-delivery
+    purpose: Identify the project's sample dataset, test accounts per role, and extra records for edge, error, and permission cases; seed only on local or test environments the project allows.
+    output: sample_data_plan_and_seed_evidence
+  - name: implement
+    role: task_supplied_developer
+    skill: developer-ticket-context
+    purpose: Implement the selected child task against the pinned Product Docs, run the repository's build, test, and gate commands, and hand the task to QC with the commit and self-check results.
+    output: dev_handoff_with_commit_and_self_check
+  - name: qc_test
+    role: qc-test-designer
+    skill: qa-test-design
+    purpose: Prepare or update test cases for the child task's AC, execute them and related regression on the sample data, and record observed results with evidence. Log each test case whose expected result is unclear from the spec as AMB-xx.
+    output: qc_run_report
+  - name: label_passed
+    role: dev-qc-coordinator
+    skill: dev-qc-delivery
+    purpose: When every test case of the child task and its related regression passed and none is ambiguous, apply the Passed label with the run summary. On failure, add no label, post the run report, hand back to Dev, and restart this run.
+    output: passed_label_with_link_or_failure_handoff
+  - name: report_ambiguities
+    role: dev-qc-coordinator
+    skill: dev-qc-delivery
+    purpose: Before finishing, report every open AMB-xx test case to the PO with the child task link, a specific question, and the blocked scope; mark the run BLOCKED until the PO clarifies, then rerun the affected test cases.
+    output: po_ambiguity_report_or_none
+constraints:
+  - Run one record per child task, in the delivery order; Dev may start the next child task while QC tests the current one.
+  - Never use production data, real customer data, or production environments; never send real email, SMS, or notifications without permission.
+  - Use a single Passed label; apply it only from QC's own observed evidence. Dev reports are not QC evidence, and an ambiguous test case is not Passed.
+  - Change tracker labels only when the task requests it and the agent has write access; otherwise list the child tasks to label for the owner.
+  - On QC failure, record the run report, add no label, then restart this run with the run ID as reason so implement and qc_test repeat.
+  - Do not finish the run while ambiguous test cases remain unreported to the PO.
+  - Use the target project's tracker, label name, sample data, environments, and checks.
+  - Persist run state before the first stage and after every stage; resume without repeating unchanged completed work.
+  - Delete only this run record after successful completion or explicit cancellation.

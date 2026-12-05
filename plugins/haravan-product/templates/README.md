@@ -14,6 +14,7 @@
 | Màn hình, luồng và trạng thái | [UX Spec](UX-SPEC-TEMPLATE.md) với mẫu bảng cho điều hướng, cấu tạo màn hình, tương tác, trạng thái, truy vết và mức sẵn sàng |
 | Chuẩn thiết kế dùng chung | [Foundation](DESIGN-FOUNDATION-TEMPLATE.md), [Component](DESIGN-COMPONENT-TEMPLATE.md), [Pattern](DESIGN-PATTERN-TEMPLATE.md), [Manifest](DESIGN-SYSTEM-MANIFEST-TEMPLATE.yaml), [Tham chiếu DS](DESIGN-REFERENCES-TEMPLATE.yaml) |
 | Bàn giao triển khai | [Developer Handoff](DEVELOPER-HANDOFF-TEMPLATE.md) |
+| Giao việc Dev + QC cuốn chiếu | [Task con](CHILD-TASK-TEMPLATE.md), [QC Run Report](QC-RUN-REPORT-TEMPLATE.md), theo [Quy ước giao việc Dev + QC](../references/dev-qc-delivery-contract.md) |
 | Cấu hình repo dự án | [Repository Profile](REPOSITORY-PROFILE-TEMPLATE.yaml), [Project Doc Adapter](PROJECT-DOC-ADAPTER-TEMPLATE.json) |
 | Cấu hình agent và workflow | [Agent](AGENT-TEMPLATE.md), [Skill](SKILL-TEMPLATE.md), [Workflow](WORKFLOW-TEMPLATE.md), [Ghi chú run cũ](WORKFLOW-RUN-RECORD-TEMPLATE.md) |
 

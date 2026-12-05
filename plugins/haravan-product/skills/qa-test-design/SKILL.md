@@ -22,13 +22,16 @@ Resolve project/ticket/code revision/approved docs using `developer-ticket-conte
 ## Procedure
 1. Create a **requirement-to-test matrix** per AC ID; retain BR/UX/DS references for observable behavior and record whether test is FE, BE, E2E or non-functional where specified.
 2. Cover positive, negative, boundary, permissions, empty/loading/error/retry, accessibility, concurrent or race scenarios only when relevant. Distinguish explicit acceptance from risk-driven exploratory scenarios.
-3. Identify dependencies, fixtures, environment and data setup; avoid production personal data and unsafe destructive testing.
+3. Identify dependencies, fixtures, environment and data setup. Test on the project's sample data (seed scripts, fixtures, per-role test accounts) on local or test environments only; record the dataset per test and prepare explicit records for edge, error and permission cases. Never use production or real customer data, and avoid unsafe destructive testing.
 4. Rank critical journeys and regression tests by customer/business impact, likelihood and change footprint.
 5. Mark `MISSING_SPEC` or `NEEDS_DECISION` for ambiguous expectations. Do not manufacture pass criteria, API signatures, severity conventions or numerical thresholds.
 6. Define objective expected outcomes and test steps that can be repeated by another engineer.
 
 ## Output
 Test plan with scope and exclusions, `test_id`, US/AC/BR/UX references, layer, priority, preconditions, actions, expected result, fixture/environment, execution state `NOT_RUN` and decision gaps. Keep links to test cases in the ticket or existing project test management system as instructed by `AGENTS.md`.
+
+## Execution and handoff
+When asked to execute tests for a child task, record only observed `Passed`/`Failed` results with evidence; a test that cannot run because of environment or missing data is `Failed` with the reason. Report with the [QC run report template](../../templates/QC-RUN-REPORT-TEMPLATE.md) and follow the [Dev + QC delivery contract](../../references/dev-qc-delivery-contract.md) for the `Passed` label and for reporting ambiguous test cases (`AMB-xx`) to the PO.
 
 ## Done criteria
 Every applicable AC mapped to at least one test or explicitly marked `BLOCKED`; no invented Product requirement; untestable ACs escalated.
