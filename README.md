@@ -44,10 +44,14 @@ Check that Haravan Product is enabled and shows the expected version. If Codex s
 
 ### Claude Desktop Pro/Plus
 
-1. In Claude Desktop, open **Plugins → Add → Manage Marketplaces**.
-2. Find **haravan-product-marketplace**, click **…**, then **Check for updates**.
-3. Go back to **Plugins**, open **Haravan Product**, and click **Update**.
-4. Confirm the plugin shows the latest version listed at the top of this README.
+Open Terminal and run:
+
+```bash
+claude plugin marketplace update haravan-product-marketplace
+claude plugin update haravan-product
+```
+
+Restart Claude Desktop, then confirm the plugin shows the latest version listed at the top of this README.
 
 ## Templates
 
