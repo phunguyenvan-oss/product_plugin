@@ -17,7 +17,7 @@ The package does not encode task-specific Bot IDs, project paths, workflow IDs, 
 
 ## Latest version
 
-The current plugin release is **v1.0.9**. Confirm this version after updating.
+The current plugin release is **v1.0.10**. Confirm this version after updating.
 
 ## Execute workflows
 
