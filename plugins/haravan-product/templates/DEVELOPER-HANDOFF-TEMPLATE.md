@@ -23,11 +23,11 @@ Khi có phụ thuộc, nêu rõ phụ thuộc vào luồng, tài liệu hoặc p
 
 Chia phạm vi thành task con nhỏ nhất mà QC nghiệm thu được độc lập và giao cuốn chiếu theo thứ tự, theo [Quy ước giao việc Dev + QC](../references/dev-qc-delivery-contract.md). Mỗi task con tạo theo [mẫu task con](CHILD-TASK-TEMPLATE.md). Bỏ mục này khi ticket chỉ có một kết quả nghiệm thu.
 
-| Thứ tự | Task con | Lớp | AC liên quan | Phụ thuộc | Dữ liệu mẫu để test | Label |
+| Thứ tự | Task con | Lớp | AC liên quan | Phụ thuộc | Dữ liệu mẫu để test | Passed |
 |---|---|---|---|---|---|---|
-| `T1` | <Kết quả nghiệm thu và link task> | <BE / FE / BE + FE> | <AC ID> | <Task hoặc API cần xong trước, hoặc `Không`> | <Bộ seed, tài khoản theo vai trò> | <`Dev::Doing` … `QC::Passed`> |
+| `T1` | <Kết quả nghiệm thu và link task> | <BE / FE / BE + FE> | <AC ID> | <Task hoặc API cần xong trước, hoặc `Không`> | <Bộ seed, tài khoản theo vai trò> | <Có / Chưa> |
 
-Issue gốc chỉ chuyển sang nghiệm thu xong khi mọi task con đã `QC::Passed`.
+QC gắn label `Passed` lên task con khi pass. Issue gốc chỉ nghiệm thu xong khi mọi task con đã `Passed` và không còn test case mơ hồ chờ PO.
 
 ## Phiên bản Product Docs
 

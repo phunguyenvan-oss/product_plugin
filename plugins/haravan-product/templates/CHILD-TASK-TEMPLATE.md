@@ -5,7 +5,7 @@
 - **Issue bàn giao gốc** — <Link issue gốc; Product Docs tại SHA đã duyệt nằm ở issue gốc>
 - **Thứ tự giao** — <T1, T2, …> · **Lớp thực hiện** — <BE / FE / BE + FE>
 - **Phụ thuộc** — <Task con hoặc API cần xong trước, hoặc `Không`>
-- **Label hiện tại** — <`Dev::Doing` / `Dev::Done` / `QC::Testing` / `QC::Failed` / `QC::Passed`>
+- **Passed** — <Có label `Passed` hay chưa>
 
 ## Kết quả nghiệm thu
 
@@ -33,4 +33,6 @@
 
 ## Kết quả QC
 
-<Run ID, số TC Passed/Failed, link run report. Cập nhật label theo quy ước khi có kết quả.>
+<Run ID, số TC Passed/Failed, link run report. Gắn label `Passed` khi pass hết và không còn TC mơ hồ.>
+
+**Test case còn mơ hồ** — <`AMB-xx`: TC ID, điều chưa rõ, câu hỏi cho PO; bỏ dòng này khi không có>

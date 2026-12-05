@@ -9,7 +9,7 @@
 | <Z> | <X> | <Y> |
 
 - **Kết luận** — <`PASSED ALL` / `FAILED`>
-- **Label cập nhật** — <`QC::Passed` / `QC::Failed`> trên <link task con>
+- **Label** — <Đã gắn `Passed` / Chưa gắn vì còn TC Failed hoặc mơ hồ> trên <link task con>
 - **Handoff cho** — <Dev: sửa các TC Failed ở mục 3 / PO hoặc QC lead: xác nhận nghiệm thu>
 
 ## 2. Thông tin lần chạy
@@ -47,6 +47,14 @@ Chỉ có hai kết quả: Passed hoặc Failed. TC không chạy được vì m
 - **Kết quả thực tế** — <Đúng những gì quan sát được>
 - **Evidence** — <Ảnh, console error, request lỗi (method, URL, status, response rút gọn)>
 
-## 5. Ghi chú
+## 5. Test case còn mơ hồ cần PO làm rõ
+
+TC mơ hồ không tính là Passed. Ghi "Không có" khi mọi kết quả mong đợi đã rõ.
+
+| ID | TC ID | AC, BR hoặc UX liên quan | Điều chưa rõ | Câu hỏi cho PO | Phần bị chặn |
+|---|---|---|---|---|---|
+| `AMB-01` | <TC ID> | <ID và link> | <Spec thiếu hoặc mâu thuẫn ở đâu> | <Một câu hỏi cụ thể> | <TC hoặc task con chưa thể Passed> |
+
+## 6. Ghi chú
 
 <Lỗi ngoài bộ TC cần bổ sung test case, hoặc TC lỗi thời cần cập nhật. Bỏ mục này khi không có.>

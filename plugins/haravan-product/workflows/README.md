@@ -8,7 +8,7 @@ These workflow definitions are executed by the host agent. Codex or Claude coord
 | [Product to development handoff](product-to-dev.yaml) | A product request needs requirements, relevant UX work, review, and handoff. | A traceable documentation package for the requested scope. |
 | [Requirements to UX](requirement-to-design.yaml) | Confirmed requirements need UX behavior and targeted reviews. | Requirements and UX artifacts aligned to project sources. |
 | [Change impact](change-impact.yaml) | An approved source or decision changes and its consumers need review. | Impact summary and targeted follow-up actions. |
-| [Dev + QC delivery](dev-qc-delivery.yaml) | A READY handoff is split into child tasks that Dev and QC deliver one by one. | Child tasks tested on sample data, with labels updated from QC results. |
+| [Dev + QC delivery](dev-qc-delivery.yaml) | A READY handoff is split into child tasks that Dev and QC deliver one by one. | Child tasks tested on sample data, labeled Passed by QC, and open ambiguities reported to the PO. |
 | [Product content](product-content.yaml) | Help, announcement, or release-note content is requested. | Source-traceable content draft and next steps. |
 
 ## Run a workflow

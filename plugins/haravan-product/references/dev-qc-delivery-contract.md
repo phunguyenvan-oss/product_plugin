@@ -1,12 +1,12 @@
 # Quy ước giao việc Dev + QC
 
-Áp dụng sau khi Developer Handoff đã `READY`: chia phạm vi bàn giao thành task con, Dev làm và QC nghiệm thu cuốn chiếu từng task trên dữ liệu mẫu, rồi cập nhật label task con theo kết quả QC. Hướng dẫn, tracker, tên label và môi trường test của dự án đích luôn được ưu tiên.
+Áp dụng sau khi Developer Handoff đã `READY`: chia phạm vi bàn giao thành task con, Dev làm và QC nghiệm thu cuốn chiếu từng task trên dữ liệu mẫu, rồi gắn label `Passed` cho task con khi QC pass và báo PO các test case còn mơ hồ. Hướng dẫn, tracker, tên label và môi trường test của dự án đích luôn được ưu tiên.
 
 ## 1. Chia nhỏ task
 
 - Mỗi task con là một lát cắt dọc nhỏ nhất mà QC nghiệm thu được độc lập: một luồng, một trạng thái hoặc một nhóm AC có kết quả quan sát được. Không chia theo lớp kỹ thuật nếu lớp đó không tự nghiệm thu được (ví dụ chỉ "tạo bảng DB").
 - Task con nằm dưới issue bàn giao gốc (child task, sub-task hoặc task list theo tracker của dự án). Issue gốc giữ link Product Docs tại SHA đã duyệt; task con chỉ link lại issue gốc và các AC/BR/UX liên quan, không chép spec.
-- Mỗi task con ghi: kết quả nghiệm thu, AC/BR/UX liên quan, lớp thực hiện (BE, FE hoặc cả hai), phụ thuộc, bộ dữ liệu mẫu dùng để test và label hiện tại. Dùng [mẫu task con](../templates/CHILD-TASK-TEMPLATE.md).
+- Mỗi task con ghi: kết quả nghiệm thu, AC/BR/UX liên quan, lớp thực hiện (BE, FE hoặc cả hai), phụ thuộc, bộ dữ liệu mẫu dùng để test và đã `Passed` hay chưa. Dùng [mẫu task con](../templates/CHILD-TASK-TEMPLATE.md).
 - Mỗi AC trong phạm vi thuộc ít nhất một task con. AC chưa có task con thì ghi rõ lý do (ngoài phạm vi, bị chặn bởi câu hỏi mở).
 - Kích thước gợi ý: Dev làm xong và QC test xong trong khoảng một đến hai ngày. Task lớn hơn thì chia tiếp.
 - Đánh số thứ tự giao (`T1`, `T2`, …) theo phụ thuộc: API và dữ liệu nền trước, luồng chính trước luồng phụ, trạng thái lỗi và quyền sau luồng chính khi không phụ thuộc ngược.
@@ -27,27 +27,26 @@
 - Dữ liệu cho trường hợp biên, lỗi và quyền phải được chuẩn bị rõ trong test case, không dựa vào dữ liệu ngẫu nhiên đang có.
 - Thiếu dữ liệu làm một test case không chạy được thì tính là `Failed` với loại `Không chạy được` và nêu lý do.
 
-## 4. Cập nhật label khi QC xong
+## 4. Gắn label `Passed` khi QC pass
 
-Dùng bộ label của dự án. Nếu dự án chưa quy định, dùng bộ label mặc định sau (scoped label: mỗi nhóm chỉ giữ một giá trị):
+- Chỉ dùng một label: `Passed` (hoặc tên tương đương dự án đã quy định). Không dùng label cho các bước Dev đang làm, chờ QC hay QC fail.
+- QC gắn `Passed` lên task con khi mọi test case của task đó và phần hồi quy liên quan đều Passed, với bằng chứng QC tự quan sát. Báo cáo của Dev không thay cho bằng chứng QC.
+- Khi gắn `Passed`, comment tóm tắt lần chạy (Run ID, số TC Passed, môi trường, bộ dữ liệu mẫu) và đóng task con nếu quy trình dự án cho phép.
+- Khi có TC Failed, không gắn label. Comment run report theo [mẫu](../templates/QC-RUN-REPORT-TEMPLATE.md) và gán lại cho Dev. Nếu hồi quy làm hỏng một task con đã `Passed`, gỡ `Passed` khỏi task đó và comment lý do.
+- Issue gốc chỉ nghiệm thu xong khi mọi task con đã `Passed`; việc đóng issue gốc theo quyết định của PO hoặc quy trình dự án.
+- Agent chỉ gắn hoặc gỡ label khi task yêu cầu và có quyền ghi vào tracker. Báo đúng thay đổi kèm link task; nếu không có quyền thì liệt kê task cần gắn `Passed` để người phụ trách cập nhật.
 
-| Label | Khi nào gắn | Ai gắn |
-|---|---|---|
-| `Dev::Doing` | Dev bắt đầu làm task con | Dev |
-| `Dev::Done` | Dev tự kiểm đạt và bàn giao cho QC | Dev |
-| `QC::Testing` | QC bắt đầu test task con | QC |
-| `QC::Failed` | Có test case Failed; kèm run report trong comment | QC |
-| `QC::Passed` | Mọi test case của task con và hồi quy liên quan đều Passed | QC |
+## 5. Báo PO các test case còn mơ hồ
 
-- Chỉ gắn `QC::Passed` khi QC đã tự quan sát kết quả đúng và có bằng chứng. Báo cáo của Dev không thay cho bằng chứng QC.
-- Khi gắn `QC::Passed`, bỏ `QC::Testing`/`QC::Failed`, comment tóm tắt run (Run ID, số TC Passed, môi trường, bộ dữ liệu mẫu) và đóng task con nếu quy trình dự án cho phép.
-- Khi `QC::Failed`, comment run report theo [mẫu](../templates/QC-RUN-REPORT-TEMPLATE.md) và gán lại cho Dev. Sau khi Dev sửa, task con quay lại `Dev::Done` rồi `QC::Testing`.
-- Chỉ cập nhật label của các task con có trong lần chạy. Issue gốc chỉ chuyển sang trạng thái nghiệm thu xong khi mọi task con đã `QC::Passed`; việc đóng issue gốc theo quyết định của PO hoặc quy trình dự án.
-- Agent chỉ đổi label khi task yêu cầu và có quyền ghi vào tracker. Báo đúng label đã đổi kèm link task; nếu không có quyền thì liệt kê label cần đổi để người phụ trách cập nhật.
+- Trong lúc thiết kế và chạy test, QC ghi mỗi điểm spec thiếu, mâu thuẫn hoặc chưa đủ để xác định kết quả mong đợi thành một mục `AMB-xx`: TC ID, AC/BR/UX liên quan, điều chưa rõ, giả định đang dùng (nếu có) và mức ảnh hưởng.
+- TC còn mơ hồ không được tính là Passed. Task con chứa TC đó chưa được gắn `Passed` cho đến khi PO làm rõ và QC chạy lại, trừ khi PO xác nhận tách TC đó ra khỏi phạm vi task.
+- Khi kết thúc workflow, kể cả khi mọi task con khác đã `Passed`, gửi PO danh sách các `AMB-xx` còn mở kèm link task con, câu hỏi cụ thể cần PO trả lời và phần bị chặn. Ghi danh sách này vào issue gốc theo quy trình dự án.
+- Sau khi PO trả lời, cập nhật tài liệu nguồn và test case, chạy lại các TC liên quan rồi mới gắn `Passed`. Workflow chỉ kết thúc ở trạng thái hoàn tất khi không còn `AMB-xx` mở; ngược lại báo `BLOCKED` chờ PO.
 
 ## Kiểm tra trước khi báo xong
 
 - Mọi AC trong phạm vi thuộc một task con hoặc có lý do ghi rõ.
-- Mỗi task con có kết quả nghiệm thu, dữ liệu mẫu và label đúng với trạng thái thực tế.
-- Mỗi `QC::Passed` có run report hoặc comment chứng minh; mỗi `QC::Failed` có lỗi tái hiện được.
+- Mỗi task con có kết quả nghiệm thu và dữ liệu mẫu; chỉ task con đã pass đủ mới có label `Passed`, kèm comment chứng minh.
+- Mỗi TC Failed có lỗi tái hiện được.
+- Mọi `AMB-xx` còn mở đã được gửi PO kèm câu hỏi cụ thể.
 - Không có dữ liệu thật, secret hay thông tin cá nhân trong task, comment và evidence.

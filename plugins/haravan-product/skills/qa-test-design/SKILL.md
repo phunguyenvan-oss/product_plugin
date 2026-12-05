@@ -31,7 +31,7 @@ Resolve project/ticket/code revision/approved docs using `developer-ticket-conte
 Test plan with scope and exclusions, `test_id`, US/AC/BR/UX references, layer, priority, preconditions, actions, expected result, fixture/environment, execution state `NOT_RUN` and decision gaps. Keep links to test cases in the ticket or existing project test management system as instructed by `AGENTS.md`.
 
 ## Execution and handoff
-When asked to execute tests for a child task, record only observed `Passed`/`Failed` results with evidence; a test that cannot run because of environment or missing data is `Failed` with the reason. Report with the [QC run report template](../../templates/QC-RUN-REPORT-TEMPLATE.md) and follow the [Dev + QC delivery contract](../../references/dev-qc-delivery-contract.md) for child-task labels.
+When asked to execute tests for a child task, record only observed `Passed`/`Failed` results with evidence; a test that cannot run because of environment or missing data is `Failed` with the reason. Report with the [QC run report template](../../templates/QC-RUN-REPORT-TEMPLATE.md) and follow the [Dev + QC delivery contract](../../references/dev-qc-delivery-contract.md) for the `Passed` label and for reporting ambiguous test cases (`AMB-xx`) to the PO.
 
 ## Done criteria
 Every applicable AC mapped to at least one test or explicitly marked `BLOCKED`; no invented Product requirement; untestable ACs escalated.

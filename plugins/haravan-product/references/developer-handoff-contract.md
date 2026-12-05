@@ -25,7 +25,7 @@ Keep unresolved questions visible with an owner and next action. A ticket with a
 
 ## Child tasks and rolling delivery
 
-When the handoff covers more than one independently testable flow, include the proposed child-task breakdown and delivery order in the handoff. After the handoff is `READY`, split, deliver, test on sample data, and label child tasks according to the [Dev + QC delivery contract](dev-qc-delivery-contract.md) and the `dev-qc-delivery` workflow.
+When the handoff covers more than one independently testable flow, include the proposed child-task breakdown and delivery order in the handoff. After the handoff is `READY`, split, deliver, test on sample data, label passed child tasks, and report ambiguous test cases to the PO according to the [Dev + QC delivery contract](dev-qc-delivery-contract.md) and the `dev-qc-delivery` workflow.
 
 ## Work-tracker actions and lifecycle
 
