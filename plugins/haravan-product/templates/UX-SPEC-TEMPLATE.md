@@ -129,6 +129,12 @@ Chọn trạng thái phù hợp với màn hình. Ghi rõ khi nào dữ liệu n
 |---|---|---|---|---|---|
 | `F-001` / <Nhãn> | <Điều kiện> | <Giá trị hoặc định dạng đã xác minh> | <Khi nhập, rời trường hoặc gửi> | <Thông báo, vị trí hiển thị và cách tiếp tục> | <ID> |
 
+Khi kiểm tra liên quan nhiều trường, ghi tổ hợp hợp lệ và kết quả khi một trường đã nhập sai, kể cả khi các trường còn lại hợp lệ. Nêu thời điểm kiểm tra lại khi người dùng sửa trường liên quan.
+
+| Trường liên quan | Tổ hợp hợp lệ | Khi một trường đã nhập sai | Vị trí báo lỗi và cách sửa | Điều kiện cho phép gửi |
+|---|---|---|---|---|
+| <ID và nhãn các trường> | <Giá trị hoặc quan hệ giữa các trường> | <Phản hồi và dữ liệu đã nhập được giữ hay đặt lại> | <Trường, nhóm trường hoặc vùng thông báo và cách sửa> | <Các điều kiện cần đạt trước khi có thể gửi> |
+
 ### 10.2. Nội dung UI và xác nhận
 
 | Ngữ cảnh | Tiêu đề hoặc nhãn | Mô tả hoặc hỗ trợ | Hành động chính | Hành động phụ | Trạng thái nguồn |
