@@ -11,6 +11,14 @@
 - **Phạm vi** — <Hành vi hoặc phần thay đổi thuộc ticket>
 - **Ngoài phạm vi** — <Phần không thuộc ticket, nếu cần làm rõ>
 
+Khi ticket có nhiều luồng hoặc chỉ bàn giao một phần feature, ghi rõ phạm vi theo từng luồng. Mỗi dòng mô tả phần được triển khai trong ticket và kết quả Dev hoặc QC có thể nghiệm thu.
+
+| Luồng trong phạm vi | Kết quả nghiệm thu | AC, BR và UX liên quan | Link tới contract hoặc triển khai hiện có | Tình trạng phụ thuộc |
+|---|---|---|---|---|
+| <Tên luồng và phần bàn giao> | <Kết quả quan sát được và điều kiện đạt> | <ID và link tới mục áp dụng> | <Link đã xác minh, hoặc ghi rõ chưa có> | <Có thể triển khai độc lập, phụ thuộc đã đáp ứng hoặc còn chờ> |
+
+Khi có phụ thuộc, nêu rõ phụ thuộc vào luồng, tài liệu hoặc phần triển khai nào. Nếu có blocker, chỉ rõ luồng bị chặn, lý do và điều kiện để tiếp tục.
+
 ## Phiên bản Product Docs
 
 - **Repo Product Docs** — <Link repo>

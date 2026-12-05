@@ -26,7 +26,17 @@ Ghi đối tượng, vai trò, trạng thái hoặc nền tảng chịu tác đ�
 - **Hệ thống thực hiện** — <Hành vi và kết quả quan sát được>
 - **Tác động dữ liệu** — <Đối tượng được tạo, sửa, xóa hoặc giữ nguyên và mốc áp dụng>
 
-Tách quy tắc khi có điều kiện hoặc kết quả độc lập. Ghi giá trị, đơn vị, giới hạn và mốc thời gian cụ thể nếu đã xác minh.
+Tách quy tắc khi có điều kiện hoặc kết quả độc lập. Giữ ID ổn định khi sửa rule. Ghi giá trị, đơn vị, giới hạn và mốc thời gian cụ thể nếu đã xác minh.
+
+Với quy tắc tính toán, ghi đầu vào, đơn vị, cơ sở tính và thứ tự từng phép tính. Chỉ rõ bước nào làm tròn, mức làm tròn, cách làm tròn và áp dụng trên từng dòng hay trên tổng. Kèm ít nhất một ví dụ có đầu vào, kết quả trung gian và kết quả cuối bằng số.
+
+Ví dụ minh họa — Từ 80.000 ₫, trừ 5.000 ₫ để có cơ sở tính là 75.000 ₫. Nhân 7,5% được 5.625 ₫. Làm tròn kết quả đến nghìn đồng gần nhất được 6.000 ₫.
+
+Với quy tắc phân quyền hoặc chuyển trạng thái có nhiều nhánh, dùng một dòng cho mỗi tổ hợp vai trò, trạng thái hiện tại và sự kiện có kết quả khác nhau. Ghi cả nhánh cho phép và nhánh bị chặn nếu áp dụng.
+
+| Vai trò | Trạng thái hiện tại | Sự kiện và điều kiện | Kết quả hoặc trạng thái tiếp theo | Tác động dữ liệu |
+|---|---|---|---|---|
+| <Vai trò và quyền liên quan> | <Trạng thái trước thao tác> | <Hành động hoặc sự kiện kích hoạt> | <Hành vi quan sát được và trạng thái sau> | <Dữ liệu tạo, sửa, xóa hoặc giữ nguyên> |
 
 ### Ngoại lệ và ví dụ
 

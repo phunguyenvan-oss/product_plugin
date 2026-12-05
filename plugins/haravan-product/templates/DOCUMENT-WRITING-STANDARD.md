@@ -23,8 +23,8 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 
 ## Câu hỏi còn mở
 
-1. Ghi câu hỏi chưa có câu trả lời tại một mục trong tài liệu chịu tác động trực tiếp. Nêu câu hỏi cụ thể, mục hoặc ID chịu ảnh hưởng, nguồn cần xác minh và việc câu hỏi có chặn bước sau hay không. Tài liệu khác dẫn link đến mục này khi cần.
-2. Khi có nguồn xác nhận, chuyển nội dung đã rõ thành câu văn đầy đủ trong mục luồng, rule, AC hoặc trạng thái tương ứng. Cập nhật các tài liệu và handoff liên quan. Ghi nguồn xác nhận theo quy ước của repo.
+1. Ghi câu hỏi chưa có câu trả lời tại một mục trong tài liệu chịu tác động trực tiếp. Nêu câu hỏi cụ thể, mục hoặc ID chịu ảnh hưởng, nguồn cần xác minh và việc câu hỏi có chặn bước sau hay không. Tài liệu khác dẫn link đến mục này khi cần. Nếu US, BR và UX mô tả mâu thuẫn, ghi từng ID và link tới mục liên quan, hành vi khác nhau trong cùng tình huống, phạm vi ảnh hưởng và luồng bị chặn nếu có.
+2. Chuyển câu hỏi cho người phụ trách phần bị ảnh hưởng. PO xác nhận quy tắc nghiệp vụ hoặc phạm vi nghiệm thu. Designer xác nhận hành vi giao diện. Khi có nguồn xác nhận, chuyển nội dung đã rõ thành câu văn đầy đủ ở đúng mục luồng, rule, AC hoặc trạng thái của tài liệu nguồn, rồi đối chiếu và cập nhật US, BR, UX, AC và handoff liên quan. Ghi nguồn xác nhận và cập nhật link handoff tới revision đã duyệt theo quy ước của repo.
 3. Xóa dòng đã giải quyết khỏi mục câu hỏi và khỏi danh sách blocker tương ứng. Khi không còn câu hỏi thì bỏ mục này, hoặc ghi “Không có” nếu template dự án bắt buộc giữ. Nếu vẫn còn câu hỏi chặn một phần phạm vi, giữ trạng thái review phù hợp cho phần đó.
 
 ## Ví dụ minh họa
