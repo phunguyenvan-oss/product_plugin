@@ -8,66 +8,47 @@ owner_role: "PO"
 source_refs: []
 related_ids: []
 ---
-# Business Rules — <Feature>
+# Quy tắc nghiệp vụ — <Tên tính năng>
 
-> This is a creation template, not an approved product artifact.
-> Replace every placeholder and validate the target project's current schema before writing.
+> Xem [Chuẩn viết tài liệu](DOCUMENT-WRITING-STANDARD.md). Thay nội dung mẫu và bỏ các dòng hướng dẫn trước khi bàn giao.
 
-## BR-<FEATURE>-001 — <Rule name>
+## BR-<FEATURE>-001 — <Tên quy tắc>
 
-### Applicability
+### Phạm vi áp dụng
 
-State the capability, actor, locations/roles, scope boundary and any conditions under which this rule does not apply.
+Ghi đối tượng, vai trò, trạng thái hoặc nền tảng chịu tác động. Nêu trường hợp loại trừ và thứ tự ưu tiên nếu có quy tắc chồng lấn.
 
-### Condition / Action
+### Điều kiện và hành vi
 
-Write one independently testable behavioral contract:
+- **Điều kiện trước** — <Trạng thái, quyền và dữ liệu phải có>
+- **Sự kiện** — <Hành động người dùng hoặc sự kiện hệ thống>
+- **Nếu** — <Điều kiện có thể xác định được>
+- **Hệ thống thực hiện** — <Hành vi và kết quả quan sát được>
+- **Tác động dữ liệu** — <Đối tượng được tạo, sửa, xóa hoặc giữ nguyên và mốc áp dụng>
 
-- **Preconditions:** <state required before the trigger>
-- **Trigger:** <user action or system event>
-- **When:** <specific condition or branch>
-- **Then:** <observable system behavior>
-- **Validate:** <accepted/rejected values and visible feedback>
-- **Data effect:** <create/update/delete/retain/snapshot>
+Tách quy tắc khi có điều kiện hoặc kết quả độc lập. Ghi giá trị, đơn vị, giới hạn và mốc thời gian cụ thể nếu đã xác minh.
 
-Use stable literals for enum values, statuses, UI copy or field names only when they are authoritative.
+### Ngoại lệ và ví dụ
 
-### Examples / Nonexamples
-
-| Type | Given | When | Expected |
+| Tình huống | Điều kiện và hành động | Kết quả quan sát được | Tác động dữ liệu |
 |---|---|---|---|
-| Example | <valid state> | <trigger> | <observable result> |
-| Nonexample | <invalid or blocked state> | <trigger> | <visible rejection and unchanged data> |
+| Hợp lệ | <Đầu vào và sự kiện> | <Kết quả> | <Dữ liệu sau thao tác> |
+| Bị chặn | <Quyền, trạng thái hoặc dữ liệu không hợp lệ> | <Phản hồi và cách tiếp tục nếu có> | <Dữ liệu thay đổi hay giữ nguyên> |
 
-### Exceptions
+Bổ sung ưu tiên, xung đột, hoàn tác hoặc lưu trữ khi liên quan. Gắn link tới US, AC và UX bị tác động.
 
-Record precedence, empty/error states, permissions, concurrency/conflict behavior, rollback, destructive-action handling, recovery and retention. Use `OPEN_QUESTION` when the target project has not decided.
+## Đối chiếu nguồn nghiên cứu
 
-### Affected Stories
+Nếu cần truy vết, liên kết `BRC-*`, `DET-*`, `EV-*` hoặc bài Help trực tiếp tới từng BR. Dữ kiện nghiên cứu chưa đủ để xác định hành vi thì giữ dưới dạng câu hỏi và ghi phạm vi bị ảnh hưởng.
 
-- `US-<FEATURE>-001`
+## Câu hỏi còn mở
 
-### Source / Decision Owner / Status
+| ID | Câu hỏi cần trả lời | Mục hoặc ID bị ảnh hưởng | Có chặn bước sau? | Nguồn hoặc người xác minh |
+|---|---|---|---|---|
+| `OQ-001` | <Một câu hỏi cụ thể> | <Mục, ID hoặc đường dẫn> | <Có/Không và lý do> | <Nguồn hoặc vai trò> |
 
-- Research and evidence: `BRC-*`, `DET-*`, `EV-*`.
-- PO decision: `<decision ID or NONE>`.
-- Decision owner: `<PO|PRODUCT_DESIGNER|ENGINEERING>`.
-- Status: `DRAFT`.
+Khi đã rõ, cập nhật mục chính và các tài liệu liên quan rồi xóa dòng đã giải quyết. Bỏ mục này khi hết câu hỏi, trừ khi repo yêu cầu giữ tiêu đề.
 
-## Research-to-rule mapping
+## Nguồn và trạng thái
 
-| Research candidate (`BRC-*`) | Project rule | Disposition | Remaining decision |
-|---|---|---|---|
-| `BRC-<CAPABILITY>-001` | `BR-<FEATURE>-001` | `BR_DRAFT_READY` | `<none or decision ID>` |
-
-Only map a candidate when its condition, behavior, validation, data effect, exceptions and evidence are sufficient. `NEEDS_DECISION` and `BLOCKED` candidates remain visible but cannot be presented as complete rules. Follow the task-supplied research and requirements guidance for any additional derivation criteria.
-
-## Rule quality gate
-
-- One rule expresses one independently testable behavior.
-- Examples and nonexamples agree with the condition/action.
-- Failure and blocked paths describe observable outcomes.
-- Data impact and retention are explicit.
-- Dependencies and affected stories resolve.
-- Source evidence and decision owner are traceable.
-- No competitor-only behavior or unsupported inference is marked `APPROVED`.
+Liên kết tài liệu gốc bằng ID và đường dẫn trực tiếp. Ghi bằng chứng xác nhận, phiên bản và trạng thái tại đây hoặc trong metadata theo quy định của repo.

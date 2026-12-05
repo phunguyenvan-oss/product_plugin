@@ -38,6 +38,10 @@ When a DS ID/token/pattern changes, search manifests and UX specs for every cons
 ## Constraints
 Do not install new framework components, generate frontend code under the guise of design standards, assume shared DS across projects, or auto-merge to protected branches.
 
+## Chuẩn nội dung bàn giao
+
+Áp dụng [Chuẩn viết tài liệu](../../templates/DOCUMENT-WRITING-STANDARD.md). Ghi rõ khi nào dùng component hoặc pattern, trạng thái quan sát được và cách áp dụng token. Khi câu hỏi đã rõ, cập nhật mục sử dụng, trạng thái hoặc token rồi xóa câu hỏi đã giải quyết.
+
 ## Toolkit template reference
 
 Use the relevant [Design System templates](../../templates/README.md): [manifest](../../templates/DESIGN-SYSTEM-MANIFEST-TEMPLATE.yaml), [foundation](../../templates/DESIGN-FOUNDATION-TEMPLATE.md), [component](../../templates/DESIGN-COMPONENT-TEMPLATE.md), [pattern](../../templates/DESIGN-PATTERN-TEMPLATE.md), and [feature references](../../templates/DESIGN-REFERENCES-TEMPLATE.yaml). If the target project supplies its own templates, use those instead. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

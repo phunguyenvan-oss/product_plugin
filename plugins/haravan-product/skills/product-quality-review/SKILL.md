@@ -43,6 +43,10 @@ Product Quality Reviewer can **recommend** readiness but cannot approve business
 ## Report
 Coverage scope and tested files, limitations, findings table, dependency impacts, final verdict, required PO/Designer actions, evidence of approval if known.
 
+## Chuẩn nội dung bàn giao
+
+Áp dụng [Chuẩn viết tài liệu](../../templates/DOCUMENT-WRITING-STANDARD.md) khi review. Ghi finding có file/mục cụ thể nếu tài liệu còn placeholder, dẫn chung chung tới trao đổi, thiếu điều kiện hoặc kết quả quan sát, hoặc vẫn để nội dung đã xác minh trong câu hỏi còn mở. Đánh giá câu hỏi chưa rõ theo phạm vi bước sau bị chặn.
+
 ## Toolkit template reference
 
 Use the [template catalog](../../templates/README.md) to understand the reusable artifact shapes; compare against the target project's own current templates and rules. This package has no dedicated review-report template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

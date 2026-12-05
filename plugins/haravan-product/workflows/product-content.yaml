@@ -1,7 +1,8 @@
 schema_version: 1
 name: product-content
 description: Draft or update customer-facing Help articles, announcements, or release notes from verified inputs.
-execution: manual_or_host_coordinated
+execution: host_agent_loop
+run_state_location: host_persistent_temporary_workspace_preferred_project_repo_fallback
 context: supplied_for_each_task
 content_types:
   help_article: help-article-writing
@@ -13,27 +14,34 @@ stages:
     skill: product-orchestration
     purpose: Identify the requested content type, audience, channel, and target project.
     if_context_missing: pause_and_request_context
+    output: confirmed_content_brief
   - name: verify_sources
     role: developer-context-reader
     skill: product-document-operations
     purpose: Locate the supplied product behavior, release facts, and channel guidance.
+    output: verified_source_inventory
   - name: draft
     role: product-content-writer
     skill: selected_from_content_types
     purpose: Draft the requested content and trace claims to verified sources.
+    output: source_traceable_content_draft
   - name: editorial_review
     role: product-quality-reviewer
     skill: product-quality-review
     when: Review is requested or required by the task or channel.
     purpose: Check clarity, consistency, source traceability, and unresolved claims.
+    output: editorial_findings_and_verdict
   - name: owner_decision
     role: task_supplied_content_owner
     when: Approval is required by the task or channel process.
     purpose: Present the draft and wait for the authorized response.
+    output: approval_decision_or_waiting_gate
   - name: handoff
     role: product-content-writer
     purpose: Return the draft, evidence links, review status, and next action.
+    output: final_content_handoff
 constraints:
   - Use the task-supplied channel requirements and publication process.
   - Do not claim that content is live or publish externally without authorization and evidence.
-  - The YAML is declarative guidance and does not run automatically.
+  - Persist run state before the first stage and after every stage; resume without repeating unchanged completed work.
+  - Delete only this run record after successful completion or explicit cancellation.

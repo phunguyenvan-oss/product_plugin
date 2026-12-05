@@ -1,40 +1,44 @@
-# Developer Handoff — <Task or issue title>
+# Bàn giao triển khai — <Tên ticket hoặc thay đổi>
 
-> Status: `DRAFT`  
-> Use for work documented in Product Docs. Product Docs are canonical; do not copy their content into this handoff.
+> Xem [Chuẩn viết tài liệu](DOCUMENT-WRITING-STANDARD.md). Thay nội dung mẫu và bỏ các dòng hướng dẫn trước khi bàn giao.
 
-## Request
+> Trạng thái: `DRAFT`
 
-- Project / code repository: <project and repository URL>
-- Delivery outcome and reason: <what is requested and why>
-- Scope: <what Dev will deliver>
-- Exclusions: <what is out of scope, or NONE>
+## Yêu cầu triển khai
 
-## Approved Product Docs revision
+- **Dự án và repo code** — <Tên và link repo>
+- **Kết quả bàn giao** — <Một kết quả Dev/QC có thể demo hoặc nghiệm thu>
+- **Phạm vi** — <Hành vi hoặc phần thay đổi thuộc ticket>
+- **Ngoài phạm vi** — <Phần không thuộc ticket, nếu cần làm rõ>
 
-- Repository: <Product Docs repository URL>
-- Approved commit SHA: <full immutable SHA, or NOT APPROVED>
+## Phiên bản Product Docs
 
-Use direct links pinned to this commit. Do not link to a branch, `main`, or latest. If a source changes after approval, update the SHA and affected links and request review again.
+- **Repo Product Docs** — <Link repo>
+- **Commit đã duyệt** — <SHA đầy đủ, hoặc `NOT APPROVED` nếu bản nháp>
 
-## Product document refs
+## Tài liệu Dev cần đọc
 
-List each document Dev needs once. Put its permanent permalink in the Link column, using the approved SHA. Omit unused rows.
+Mỗi tài liệu đặt một dòng. Ghi mục liên quan và link trực tiếp tại SHA đã duyệt. Chỉ giữ hàng áp dụng; nếu tài liệu nguồn đổi, xác minh lại SHA, link và phần cần review.
 
-| Type / ID | Relevant section or path | Direct ref link |
+| Loại / ID | Mục cần đọc và mục đích | Link trực tiếp |
 |---|---|---|
-| Feature Manifest | <path> | [Feature Manifest](<permalink at approved SHA>) |
-| Story <US-123> | <relevant section> | [US-123](<permalink at approved SHA>) |
-| Business Rules <BR-123> | <relevant section> | [BR-123](<permalink at approved SHA>) |
-| Acceptance Criteria <AC-123> | <relevant section> | [AC-123](<permalink at approved SHA>) |
-| UX Spec <UX-123> | <relevant section> | [UX-123](<permalink at approved SHA>) |
-| Design System <DS-123> | <relevant section> | [DS-123](<permalink at approved SHA>) |
+| <Feature Manifest hoặc ID của US, BR, AC, UX, DS> | <Mục áp dụng cho ticket này> | [<ID hoặc tên>](<permalink tại SHA đã duyệt>) |
 
-Supporting visual reference: <screen/state and pinned link, if useful>
+**Tham chiếu hình ảnh** — <Ảnh hoặc prototype hỗ trợ; ghi màn hình/trạng thái và link phiên bản nếu có>.
 
-## Review
+## Câu hỏi còn mở
 
-- PO approval: <decision reference, or PENDING>
-- UX / Design approval: <reference, N/A, or PENDING>
-- Handoff status: <DRAFT / NEEDS_REVIEW / READY / BLOCKED>
-- Prepared by / date: <name and role> · <YYYY-MM-DD>
+| ID | Câu hỏi cần trả lời | Mục hoặc ID bị ảnh hưởng | Có chặn bước sau? | Nguồn hoặc người xác minh |
+|---|---|---|---|---|
+| `OQ-001` | <Một câu hỏi cụ thể> | <Mục, ID hoặc đường dẫn> | <Có/Không và lý do> | <Nguồn hoặc vai trò> |
+
+Khi đã rõ, cập nhật mục chính và các tài liệu liên quan rồi xóa dòng đã giải quyết. Bỏ mục này khi hết câu hỏi, trừ khi repo yêu cầu giữ tiêu đề.
+
+## Trạng thái review
+
+- **Xác nhận Product** — <Link hoặc mã xác nhận, hoặc `PENDING`>
+- **Xác nhận UX / Design** — <Link hoặc mã xác nhận, `N/A` hoặc `PENDING`>
+- **Trạng thái bàn giao** — <`DRAFT` / `NEEDS_REVIEW` / `READY` / `BLOCKED`>
+- **Người chuẩn bị và ngày** — <Tên, vai trò và ngày>
+
+Chỉ đánh dấu `READY` khi đủ xác nhận và các câu hỏi chặn phạm vi đã được xử lý trong tài liệu nguồn.

@@ -288,6 +288,10 @@ All new or modified files are draft until PO approval.
 
 Requirement Analyst must not make independent UX design decisions or technical architecture decisions.
 
+## Chuẩn nội dung bàn giao
+
+Áp dụng [Chuẩn viết tài liệu](../../templates/DOCUMENT-WRITING-STANDARD.md). Ghi điều kiện, hành vi và kết quả nghiệm thu trực tiếp vào BR/US/AC để Dev và QC thực hiện được. Đưa phần chưa rõ vào mục câu hỏi, ghi AC chịu ảnh hưởng và chuyển câu trả lời đã xác minh vào nội dung chính trước khi xóa câu hỏi.
+
 ## Toolkit template reference
 
 For reusable requirements artifacts, use [FEATURE-OVERVIEW-TEMPLATE.md](../../templates/FEATURE-OVERVIEW-TEMPLATE.md), [BUSINESS-RULES-TEMPLATE.md](../../templates/BUSINESS-RULES-TEMPLATE.md), and [USER-STORY-TEMPLATE.md](../../templates/USER-STORY-TEMPLATE.md). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

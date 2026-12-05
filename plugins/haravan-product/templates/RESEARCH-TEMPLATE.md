@@ -1,5 +1,6 @@
 **schema\_version:** 1
 
+
 **artifact\_type:** research\_template
 
 **scope\_level:** FEATURE
@@ -60,9 +61,11 @@ Mọi bảng, finding hoặc kết luận phải tham chiếu `EVD-*`; EVD ghi r
 
 # **\<Feature\> — Research Experience Template**
 
+> Áp dụng [Chuẩn viết tài liệu](DOCUMENT-WRITING-STANDARD.md). Viết kết luận, bằng chứng và giới hạn thành nội dung đọc độc lập. Đưa câu hỏi chưa rõ vào mục còn mở đúng cấp; khi đã xác minh, cập nhật nội dung chính và xóa câu hỏi đã giải quyết.
+
 Sao chép thành `{Module}_{Feature}_Research.md`. File này là nguồn research canonical duy nhất: người dùng thấy gì, làm gì, validation/rule nào áp dụng, kết quả và evidence ra sao. Dùng ASCII `Title_Snake_Case`; không giữ tên `RESEARCH.md` chung.
 
-Không tạo Google Sheet, PO tracker hoặc file quyết định song song. Câu hỏi còn mở được gửi thành một digest trong chat.
+Không tạo Google Sheet, PO tracker hoặc file quyết định song song. Giữ câu hỏi chưa giải quyết trong mục 18; có thể gửi bản tóm tắt qua chat để xin ý kiến.
 
 ## **0\\. Điều hướng nhanh**
 
@@ -124,7 +127,7 @@ Phân loại bằng chứng:
 * `PROPOSED_REQUIREMENT`/`NEEDS_DECISION`: cần PO/Designer/Engineering chốt.
 * `BLOCKED`/`UNKNOWN`: chưa có evidence; không được suy diễn.
 
-Sau khi research xong, mọi câu hỏi còn mở phải được tổng hợp thành một digest trong chat. Không tạo spreadsheet hoặc tracker song song.
+Sau khi hoàn tất lượt nghiên cứu, ghi các câu hỏi chưa giải quyết ở mục 18. Có thể gửi bản tóm tắt qua chat và dẫn về mục này.
 
 ### **2.2 Help Center và tài liệu chính thức**
 
@@ -579,9 +582,9 @@ US, UX and Design System workflows consume the persisted research documents by c
 | BRC và evidence | Business Rules draft, traceability | `<EVD-*>` |
 | Help Center rule extraction và conflict register | BR owner review, exception handling, platform adaptation | `<EVD-*>` |
 
-### **13.1 Câu hỏi cần trả lời — chat-only**
+### **13.1 Cách xử lý câu hỏi còn mở**
 
-Không tạo Google Sheet, PO tracker hoặc file quyết định song song. Sau khi research xong, gửi một digest duy nhất trong chat, nhóm theo PO, Product Designer và Engineering.
+Dùng mục 18 làm danh sách câu hỏi đang mở duy nhất trong tài liệu. Chat hỗ trợ trao đổi; người đọc ở bước sau tra trạng thái tại mục 18.
 
 Mỗi câu hỏi gồm:
 
@@ -594,7 +597,7 @@ Mỗi câu hỏi gồm:
 | Phương án | Options và recommendation nếu đủ cơ sở | `<EVD-*>` |
 | Tác động chờ | Phần business rule/prototype/FE/BE/QA/handoff bị chặn | `<EVD-*>` |
 
-Khi người dùng trả lời, cập nhật trực tiếp `{Module}_{Feature}_Research.md`, giữ ID, ghi nguồn/ngày quyết định, đổi disposition và kiểm tra lại traceability `Action → AC → Rule → BRC`.
+Khi có câu trả lời được xác minh, cập nhật trực tiếp mục luồng, quy tắc hoặc ngoại lệ trong `{Module}_{Feature}_Research.md`. Giữ các ID và liên kết bằng chứng cần truy vết, cập nhật trạng thái tương ứng, kiểm tra liên kết `Action → AC → Rule → BRC`, rồi xóa dòng đã giải quyết khỏi mục 18.
 
 ### **13.2 Điều kiện handoff**
 
@@ -646,9 +649,9 @@ Sau mỗi lần cập nhật research này:
 
 ## **17\\. Quyết định đã xác nhận**
 
-Chỉ ghi các quyết định có nguồn và ngày xác nhận. Quyết định sản phẩm không tự động nâng artifact sang `APPROVED`.
+Viết nội dung đã xác nhận ở mục chính nơi nó áp dụng. Mục này lưu ID, liên kết tới mục chính và nguồn xác nhận để truy vết. Xác nhận một nội dung không tự động nâng toàn bộ tài liệu lên `APPROVED`.
 
-| Decision ID | Nội dung đã chốt | Trạng thái | Phần còn mở | EVD ID |
+| Decision ID | Mục chính đã cập nhật | Trạng thái | Câu hỏi liên quan nếu còn | EVD ID |
 | :---- | :---- | :---- | :---- | :---- |
 | `DEC-<CAP>-NNN` hoặc `BRC-<CAP>-NNN` | `<exact decision>` | `DECIDED` | `<remaining constraint hoặc Không>` | `<EVD-*-PODEC-*>` |
 

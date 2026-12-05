@@ -82,6 +82,10 @@ Every result must report `project_id`, repository URL, `resolved_sha`, `feature_
 
 If repository inaccessible: `BLOCKED` with missing permission/source and only an explicitly labeled local draft if user supplies sufficient sources. If template unavailable: request approved template or report blocker; no unofficial replacement. If a referenced ID is missing or contradictory: `NEEDS_REVIEW`, no hidden repair.
 
+## Chuẩn nội dung bàn giao
+
+Áp dụng [Chuẩn viết tài liệu](../../templates/DOCUMENT-WRITING-STANDARD.md) cho CREATE, UPDATE và REVIEW. Viết nội dung đã xác nhận ngay tại mục áp dụng, đặt nguồn duyệt ở metadata hoặc phần nguồn. Khi câu hỏi đã rõ, cập nhật mục chính và liên kết rồi xóa dòng khỏi danh sách còn mở.
+
 ## Toolkit template reference
 
 Use the [template catalog](../../templates/README.md) to locate a reusable starting point. For repository configuration artifacts, see [REPOSITORY-PROFILE-TEMPLATE.yaml](../../templates/REPOSITORY-PROFILE-TEMPLATE.yaml) and [PROJECT-DOC-ADAPTER-TEMPLATE.json](../../templates/PROJECT-DOC-ADAPTER-TEMPLATE.json). These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

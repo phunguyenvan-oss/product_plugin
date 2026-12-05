@@ -1,6 +1,6 @@
 # Product workflows
 
-These files describe reusable workflow patterns for product tasks. They are not an automation runtime. The orchestrator or user follows the relevant sequence using available skills and host capabilities.
+These workflow definitions are executed by the host agent. Codex or Claude coordinates applicable skills and roles, records progress, runs repository-defined checks, and reports evidence. No separate MCP workflow service is required.
 
 | Workflow | Use when | Core outcome |
 |---|---|---|
@@ -10,8 +10,12 @@ These files describe reusable workflow patterns for product tasks. They are not 
 | [Change impact](change-impact.yaml) | An approved source or decision changes and its consumers need review. | Impact summary and targeted follow-up actions. |
 | [Product content](product-content.yaml) | Help, announcement, or release-note content is requested. | Source-traceable content draft and next steps. |
 
-## Task-specific context
+## Run a workflow
 
-For each run, obtain project identity, sources, repository, terminology, applicable roles, workflow order, templates, destinations, and human review requirements from the Product Owner or project instructions. These files do not encode internal project routes or approval gates.
+Ask Codex or Claude to execute a workflow by name and provide task context it cannot discover from the open repository. The host agent reads the target project's instructions, resolves source revisions, taxonomy, templates, destination, and review process, then executes applicable stages continuously.
 
-Run stages manually unless the host provides and confirms an actual runtime. If the host cannot delegate to agents, use the listed roles as sequential perspectives and record that delegation did not occur. Never claim tool access, approval, publication, or handoff without evidence.
+The agent prefers the host's documented persistent temporary workspace for run state if it survives across sessions and is discoverable. Otherwise it uses `.product-workflow/runs/<run-id>.json` in the target repo. It updates state after each stage, resumes after interruption, invokes checks documented by the target project, and deletes the record after completion or cancellation.
+
+The agent pauses only for missing essential context/access, unresolved product decisions, required human approval, or a permission prompt. The target repo and necessary tools must be available to the host. Execution occurs while the host agent is active; it is not a background job.
+
+Project identity, sources, repository, terminology, templates, storage, sequence, destinations, and review requirements come from the Product Owner or target project instructions. This plugin does not grant access, permission, or approval.
