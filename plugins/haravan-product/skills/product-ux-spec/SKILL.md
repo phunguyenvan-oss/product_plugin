@@ -69,4 +69,4 @@ UX Spec(s), DS coverage matrix and affected story/DS references, gaps/reuse evid
 
 ## Toolkit template reference
 
-Use [UX-SPEC-TEMPLATE.md](../../templates/UX-SPEC-TEMPLATE.md) when the target project has no required UX-spec template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.
+Dùng [UX-SPEC-TEMPLATE.md](../../templates/UX-SPEC-TEMPLATE.md) khi repo đích chưa có mẫu UX Spec bắt buộc. Chọn các bảng cần cho phạm vi đang viết, từ điểm vào, cấu tạo màn hình, thao tác và trạng thái đến Design System, truy vết và tham chiếu hình ảnh. Ghi câu hỏi còn mở tại đúng mục và cập nhật nội dung chính khi đã xác minh được câu trả lời. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

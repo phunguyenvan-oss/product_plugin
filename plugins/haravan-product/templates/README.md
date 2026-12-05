@@ -11,7 +11,7 @@
 | Giả thuyết cơ hội | [Opportunity Brief](OPPORTUNITY-BRIEF-TEMPLATE.md) |
 | Tổng quan tính năng | [Feature Overview](FEATURE-OVERVIEW-TEMPLATE.md) |
 | Quy tắc, nhu cầu người dùng và nghiệm thu | [Business Rules](BUSINESS-RULES-TEMPLATE.md), [User Story và AC](USER-STORY-TEMPLATE.md) |
-| Màn hình, luồng và trạng thái | [UX Spec](UX-SPEC-TEMPLATE.md) |
+| Màn hình, luồng và trạng thái | [UX Spec](UX-SPEC-TEMPLATE.md) với mẫu bảng cho điều hướng, cấu tạo màn hình, tương tác, trạng thái, truy vết và mức sẵn sàng |
 | Chuẩn thiết kế dùng chung | [Foundation](DESIGN-FOUNDATION-TEMPLATE.md), [Component](DESIGN-COMPONENT-TEMPLATE.md), [Pattern](DESIGN-PATTERN-TEMPLATE.md), [Manifest](DESIGN-SYSTEM-MANIFEST-TEMPLATE.yaml), [Tham chiếu DS](DESIGN-REFERENCES-TEMPLATE.yaml) |
 | Bàn giao triển khai | [Developer Handoff](DEVELOPER-HANDOFF-TEMPLATE.md) |
 | Cấu hình repo dự án | [Repository Profile](REPOSITORY-PROFILE-TEMPLATE.yaml), [Project Doc Adapter](PROJECT-DOC-ADAPTER-TEMPLATE.json) |
