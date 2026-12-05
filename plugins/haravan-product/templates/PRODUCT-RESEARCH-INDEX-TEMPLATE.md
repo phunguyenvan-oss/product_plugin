@@ -1,5 +1,6 @@
 **schema\_version:** 1
 
+
 **id:** "RESEARCH-\<PRODUCT\>"
 
 **artifact\_type:** "research\_index"
@@ -38,6 +39,8 @@
 **source\_refs:** \[\]
 
 # **\<Product\> — Research Index**
+
+> Áp dụng [Chuẩn viết tài liệu](DOCUMENT-WRITING-STANDARD.md). Viết kết luận, bằng chứng và giới hạn thành nội dung đọc độc lập. Đưa câu hỏi chưa rõ vào mục còn mở đúng cấp; khi đã xác minh, cập nhật nội dung chính và xóa câu hỏi đã giải quyết.
 
 Đây là bản đồ research cấp Product, không phải nơi chứa chi tiết module.
 
@@ -123,7 +126,7 @@ Chỉ ghi quan hệ xuyên module hoặc side effect không thuộc riêng một
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | `<D/GAP>` | `<module IDs>` | `<question>` | `HC-*` | `EV/DET-*` | `BRC-* / CONFLICT-*` | `PO|PRODUCT_DESIGNER|ENGINEERING|RESEARCH` | `OPEN|DECIDED|BLOCKED|SUPERSEDED` | `<action>` | `<EVD-*>` |
 
-Không đưa câu hỏi chỉ thuộc một feature lên đây nếu module research đã theo dõi đầy đủ; chỉ giữ quyết định có tác động từ hai module trở lên hoặc chặn toàn Product.
+Giữ câu hỏi chưa rõ có tác động từ hai module trở lên hoặc chặn toàn sản phẩm. Dẫn tới tài liệu cấp dưới cho câu hỏi thuộc module/feature. Khi đã xác minh, ghi tác động vào bản đồ sản phẩm hoặc quan hệ xuyên module và xóa mục khỏi danh sách còn mở.
 
 ## **6\\. Coverage tổng hợp**
 

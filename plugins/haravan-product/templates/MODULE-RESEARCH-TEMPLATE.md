@@ -1,5 +1,6 @@
 **`schema_version:`** `1`
 
+
 **`id:`** `"RESEARCH-<MODULE>"`
 
 **`artifact_type:`** `"research"`
@@ -51,6 +52,8 @@
 **`structural_preflight_status:`** `"NOT_RUN"`
 
 # **`<Module> — Module Research`**
+
+> Áp dụng [Chuẩn viết tài liệu](DOCUMENT-WRITING-STANDARD.md). Viết kết luận, bằng chứng và giới hạn thành nội dung đọc độc lập. Đưa câu hỏi chưa rõ vào mục còn mở đúng cấp; khi đã xác minh, cập nhật nội dung chính và xóa câu hỏi đã giải quyết.
 
 `Đây là canonical research cấp module, được lưu thành {Module}_Research.md. File này giữ IA, domain model, lifecycle, dependency và quyết định dùng chung.`
 
@@ -187,7 +190,9 @@ Không đánh module READY/COMPLETE nếu feature áp dụng còn thiếu một 
 
 `Chỉ đưa vào đây rule ảnh hưởng từ hai feature trở lên. Rule riêng của một feature nằm trong feature research.`
 
-### **`Findings and decisions`**
+### **`Phát hiện và câu hỏi còn mở cấp module`**
+
+Trình bày phát hiện và hành vi dùng chung ở mục 3–8 tương ứng. Bảng theo dõi chỉ giữ câu hỏi chưa rõ hoặc liên kết truy vết; khi đã xác minh, cập nhật mục chính và bỏ câu hỏi khỏi danh sách đang mở.
 
 | ID | Vấn đề | Feature / scope | Evidence | Owner | Trạng thái | Tác động | EVD ID |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |

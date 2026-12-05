@@ -63,6 +63,10 @@ Project/ref; related approved ticket/spec documents and current UX; applicable U
 ## Deliverable
 UX Spec(s), DS coverage matrix and affected story/DS references, gaps/reuse evidence and Design System Guardian handoff/response status, assumptions and open decisions, Product Designer review status. Consolidate PO/Designer questions and decisions in one list; label decisions only when evidenced, and never invent approvals. Figma/HTML links only as optional supporting artifacts when actually supplied/verified. Chỉ tạo ảnh tham chiếu hoặc artifact khi task yêu cầu hoặc workflow của dự án quy định; tuân thủ cấu hình artifact của dự án khi được cung cấp.
 
+## Chuẩn nội dung bàn giao
+
+Áp dụng [Chuẩn viết tài liệu](../../templates/DOCUMENT-WRITING-STANDARD.md). Ghi trạng thái, tương tác và copy đã xác minh ngay tại bước hoặc màn hình áp dụng. Khi đã có câu trả lời, cập nhật nội dung UX và liên kết liên quan rồi xóa câu hỏi đã giải quyết.
+
 ## Toolkit template reference
 
 Use [UX-SPEC-TEMPLATE.md](../../templates/UX-SPEC-TEMPLATE.md) when the target project has no required UX-spec template. These templates are starting points only: a template supplied by the target project takes precedence. See the [template catalog](../../templates/README.md) for the full set.

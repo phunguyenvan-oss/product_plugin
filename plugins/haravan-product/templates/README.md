@@ -1,23 +1,25 @@
-# Haravan Product plugin templates
+# Bộ mẫu tài liệu Haravan Product
 
-This is a reusable set of product document templates. The Product Owner or target project instructions supply any required source material, repository conventions, storage destination, and review process for a task. These templates are adaptable starting points, not approved product content or a complete project configuration.
+Áp dụng [Chuẩn viết tài liệu](DOCUMENT-WRITING-STANDARD.md) khi tạo hoặc cập nhật các tài liệu Product. Trước khi chọn mẫu, đọc hướng dẫn, taxonomy và template bắt buộc của repo đích. Giữ heading, schema, ID, trạng thái và đường dẫn mà repo yêu cầu.
 
-## Template groups
+## Chọn mẫu theo đầu ra
 
-- **Product documents:** feature overview, business rules, user stories, UX specifications, opportunity briefs, and Developer Handoff.
-- **Design System:** manifest, foundation, component, pattern, and feature-level design-reference templates.
-- **Research:** product and module research, index, registry, and handoff structures.
-- **Agent configuration:** generic agent, skill, and workflow templates for task-specific setup.
-- **Workflow execution:** a transient run record for resumable state. Prefer persistent host temporary storage; use the target project only as fallback. Delete the record after completion or cancellation.
-- **Repository integration:** generic repository profile and documentation adapter templates.
+| Đầu ra | Mẫu |
+|---|---|
+| Nghiên cứu cấp sản phẩm, module và tính năng | [Research Index](PRODUCT-RESEARCH-INDEX-TEMPLATE.md), [Module Research](MODULE-RESEARCH-TEMPLATE.md), [Feature Research](RESEARCH-TEMPLATE.md) |
+| Dữ liệu chuyển tiếp từ nghiên cứu | [Research Handoff JSON](RESEARCH-HANDOFF-TEMPLATE.json), [Research Registry TSV](RESEARCH-REGISTRY-TEMPLATE.tsv) |
+| Giả thuyết cơ hội | [Opportunity Brief](OPPORTUNITY-BRIEF-TEMPLATE.md) |
+| Tổng quan tính năng | [Feature Overview](FEATURE-OVERVIEW-TEMPLATE.md) |
+| Quy tắc, nhu cầu người dùng và nghiệm thu | [Business Rules](BUSINESS-RULES-TEMPLATE.md), [User Story và AC](USER-STORY-TEMPLATE.md) |
+| Màn hình, luồng và trạng thái | [UX Spec](UX-SPEC-TEMPLATE.md) |
+| Chuẩn thiết kế dùng chung | [Foundation](DESIGN-FOUNDATION-TEMPLATE.md), [Component](DESIGN-COMPONENT-TEMPLATE.md), [Pattern](DESIGN-PATTERN-TEMPLATE.md), [Manifest](DESIGN-SYSTEM-MANIFEST-TEMPLATE.yaml), [Tham chiếu DS](DESIGN-REFERENCES-TEMPLATE.yaml) |
+| Bàn giao triển khai | [Developer Handoff](DEVELOPER-HANDOFF-TEMPLATE.md) |
+| Cấu hình repo dự án | [Repository Profile](REPOSITORY-PROFILE-TEMPLATE.yaml), [Project Doc Adapter](PROJECT-DOC-ADAPTER-TEMPLATE.json) |
+| Cấu hình agent và workflow | [Agent](AGENT-TEMPLATE.md), [Skill](SKILL-TEMPLATE.md), [Workflow](WORKFLOW-TEMPLATE.md), [Ghi chú run cũ](WORKFLOW-RUN-RECORD-TEMPLATE.md) |
 
-## Use
+## Trước khi bàn giao
 
-1. Read the target project's instructions and existing taxonomy before selecting a template.
-2. Preserve the target project's naming, identifiers, statuses, evidence, and review conventions.
-3. For product research, use sources and storage destinations specified for the current task. If required access or context is missing, ask the Product Owner.
-4. Replace placeholders only with verified information. Do not treat a template as approved content.
-5. Adapt a template when project conventions require it; do not copy a parallel structure into the project by default.
-6. For multi-step workflows, follow the workflow execution contract and keep the run record out of canonical docs and commits; prefer persistent host storage and use the project repo only as fallback.
-
-Project-specific template sources or variants must be supplied with the task. This package does not embed private source links or project-specific configurations.
+- Thay nội dung mẫu bằng thông tin đã xác minh. Bỏ hướng dẫn điền, ví dụ và placeholder trong bản giao.
+- Mỗi tài liệu ghi trực tiếp hành vi và kết quả thuộc phạm vi, dùng tiếng Việt và dẫn link đến nguồn chuẩn khi cần đọc chi tiết.
+- Chỉ giữ câu hỏi chưa giải quyết. Khi đã xác minh, cập nhật mục chính và artifact liên quan, sau đó xóa câu hỏi khỏi danh sách đang mở.
+- Workflow dùng [script điều phối](../skills/product-orchestration/scripts/README.md) để lưu trạng thái tạm. Run record không nằm trong bộ tài liệu sản phẩm.

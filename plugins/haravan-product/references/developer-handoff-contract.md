@@ -17,7 +17,7 @@ Mark the handoff `DRAFT`, `NEEDS_REVIEW`, or `BLOCKED` while approval, a pinned 
 
 ## Handoff content
 
-Include the requested outcome, in-scope and out-of-scope work, linked AC/BR/US/UX/DS IDs, dependencies, codebase-specific instructions from the target repository, and relevant validation expectations. Summarize only what helps implementation; do not rewrite canonical rules or add unsupported implementation design.
+Use the [Developer Handoff template](../templates/DEVELOPER-HANDOFF-TEMPLATE.md) and [document writing standard](../templates/DOCUMENT-WRITING-STANDARD.md). State the delivery outcome and scope so Dev can act directly. Link the relevant AC/BR/US/UX/DS at the approved SHA. Put project-specific dependencies or validation in the linked source where they are needed; include only unresolved items that affect the handoff.
 
 For screenshots/prototypes, include only references that clarify the assigned change. Record the related UX ID, screen/state, viewport when relevant, source revision, and evidence/approval status. Visual evidence supplements and never replaces approved behavior, requirements, or Design System contracts.
 
@@ -37,5 +37,5 @@ Before reporting handoff readiness, verify:
 - All referenced artifact IDs and links resolve at the pinned revision.
 - Product Docs revision is approved under the target project's process.
 - Relevant UX and Design System references are included and their status is accurately represented.
-- Dependencies, validation expectations, and unresolved blockers are explicit.
+- Unresolved blockers are explicit. Any resolved question has been incorporated into the applicable source and removed from the open list.
 - No source-of-truth document was duplicated or silently changed.
