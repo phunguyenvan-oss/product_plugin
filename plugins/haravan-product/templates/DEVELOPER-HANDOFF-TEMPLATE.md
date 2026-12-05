@@ -19,6 +19,16 @@ Khi ticket có nhiều luồng hoặc chỉ bàn giao một phần feature, ghi 
 
 Khi có phụ thuộc, nêu rõ phụ thuộc vào luồng, tài liệu hoặc phần triển khai nào. Nếu có blocker, chỉ rõ luồng bị chặn, lý do và điều kiện để tiếp tục.
 
+## Task con và thứ tự giao
+
+Chia phạm vi thành task con nhỏ nhất mà QC nghiệm thu được độc lập và giao cuốn chiếu theo thứ tự, theo [Quy ước giao việc Dev + QC](../references/dev-qc-delivery-contract.md). Mỗi task con tạo theo [mẫu task con](CHILD-TASK-TEMPLATE.md). Bỏ mục này khi ticket chỉ có một kết quả nghiệm thu.
+
+| Thứ tự | Task con | Lớp | AC liên quan | Phụ thuộc | Dữ liệu mẫu để test | Label |
+|---|---|---|---|---|---|---|
+| `T1` | <Kết quả nghiệm thu và link task> | <BE / FE / BE + FE> | <AC ID> | <Task hoặc API cần xong trước, hoặc `Không`> | <Bộ seed, tài khoản theo vai trò> | <`Dev::Doing` … `QC::Passed`> |
+
+Issue gốc chỉ chuyển sang nghiệm thu xong khi mọi task con đã `QC::Passed`.
+
 ## Phiên bản Product Docs
 
 - **Repo Product Docs** — <Link repo>

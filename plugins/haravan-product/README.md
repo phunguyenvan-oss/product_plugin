@@ -5,9 +5,10 @@ Product skills, role agents, and host-executed workflow definitions for product 
 ## Package contents
 
 - `skills/` — reusable capabilities for research, requirements, UX, design-system work, quality review, testing, and product content.
-- `agents/` — 11 role agents for hosts that support native subagents, each mapped to relevant skills.
-- `workflows/` — five workflows that the Codex or Claude host agent coordinates and executes.
+- `agents/` — 12 role agents for hosts that support native subagents, each mapped to relevant skills.
+- `workflows/` — six workflows that the Codex or Claude host agent coordinates and executes.
 - `references/workflow-execution-contract.md` — run, resume, validation, approval, and cleanup rules.
+- `references/dev-qc-delivery-contract.md` — child-task split, rolling Dev + QC delivery, sample data, and QC labels.
 - `references/role-skill-matrix.md` — role-to-skill map.
 - `references/repo-integration-guide.md` — method for reviewing product documentation in an existing project repository.
 - `references/team-member-guide.md` — install instructions and host-specific role usage.
@@ -17,7 +18,7 @@ The package does not encode task-specific Bot IDs, project paths, workflow IDs, 
 
 ## Latest version
 
-The current plugin release is **v1.0.10**. Confirm this version after updating.
+The current plugin release is **v1.0.11**. Confirm this version after updating.
 
 ## Execute workflows
 

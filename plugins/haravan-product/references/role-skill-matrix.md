@@ -14,6 +14,7 @@ These portable role profiles preload the skills that best match each role. The P
 | Independent UX Reviewer | `ui-ux-evidence-review` | `ux-flow-planner` |
 | Product Quality Reviewer | `product-quality-review` | `product-document-operations` |
 | QA Test Designer | `qa-test-design` | `product-document-operations`, `product-quality-review` |
+| Dev + QC Coordinator | `dev-qc-delivery` | `developer-ticket-context`, `qa-test-design` |
 | Developer Context Reader | `developer-ticket-context` | `product-document-operations` |
 
 ## Host behavior
