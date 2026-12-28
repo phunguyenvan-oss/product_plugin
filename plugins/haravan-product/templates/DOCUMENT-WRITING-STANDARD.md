@@ -12,7 +12,7 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 
 ## Viết gọn, không lặp
 
-- Mỗi nội dung chỉ nằm ở một nơi; nơi khác dẫn mã hoặc link.
+- Mỗi nội dung chỉ nằm ở một nơi; nơi khác dẫn mã hoặc link. Trong ticket, không lặp ý giữa User Story và Business rules.
 - Given–When–Then không bắt buộc; dùng dạng ngắn nhất mà người nghiệm thu vẫn kiểm tra được.
 - Không mô tả lại giao diện đã rõ trên Figma; chỉ ghi điều Figma chưa nói rõ.
 - Chỉ viết hành vi thay đổi hoặc cần lưu ý, không chép lại toàn bộ hành vi hiện có.
@@ -21,6 +21,7 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 ## Mô tả issue của ticket
 
 - Khi ticket được lưu thành file trong repo và cũng có issue trên tracker, mô tả issue phải là đúng nội dung file ticket theo mẫu ticket của repo đích (bỏ dòng tiêu đề H1 vì đã có ở title issue), không viết bản tóm tắt riêng.
+- Cấu trúc ticket theo mẫu của repo đích: không có Acceptance Criteria; Business rules viết thẳng các rule quan trọng, không kèm link; mọi link gom vào mục Tham chiếu ở cuối ticket; mục không có nội dung thì bỏ hẳn cả tiêu đề.
 - Chỉ bổ sung tối thiểu: permalink theo SHA đã commit cho mục tham chiếu, link nguồn yêu cầu nếu có.
 - Sau khi cập nhật mô tả, đọc lại issue và đối chiếu với file ticket; khi file đổi thì đồng bộ lại.
 - Quy tắc cụ thể (đường dẫn mẫu, cách cập nhật) lấy từ `AGENTS.md` của repo đích.

@@ -29,7 +29,7 @@ Giữ nguyên tiếng Anh cho thuật ngữ chuyên môn cần thiết; tên com
 
 ## Issue description for tickets
 
-When a ticket exists both as a file in the target repository and as an issue on its tracker, the issue description must equal the ticket file content (drop the H1, since the title is the issue title), written to the repository's own ticket template. Do not write a separate summary. Allowed additions are minimal: SHA permalinks in the references section and the requester's source link. After every update, read the issue back and compare it with the file; re-sync when the file changes. Take the template path, update method and any extra rules from the target repository's `AGENTS.md`. See `templates/DOCUMENT-WRITING-STANDARD.md` for length and no-repetition principles.
+When a ticket exists both as a file in the target repository and as an issue on its tracker, the issue description must equal the ticket file content (drop the H1, since the title is the issue title), written to the repository's own ticket template. Do not write a separate summary. Keep the repository's ticket structure as is: no Acceptance Criteria, Business rules written out in full without links, all links collected in the references section at the end, empty sections dropped entirely. Allowed additions are minimal: SHA permalinks in the references section and the requester's source link. After every update, read the issue back and compare it with the file; re-sync when the file changes. Take the template path, update method and any extra rules from the target repository's `AGENTS.md`. See `templates/DOCUMENT-WRITING-STANDARD.md` for length and no-repetition principles.
 
 ## Platform evidence and adaptation
 
