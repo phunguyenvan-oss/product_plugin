@@ -10,6 +10,21 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 - Ghi trực tiếp nội dung đã xác nhận ở mục phù hợp. Các câu như “theo quyết định của PO”, “PO chốt như trao đổi” hay “tham khảo chat” không đủ để Dev hoặc QC thực hiện. Giữ nguồn, link xác nhận hoặc lịch sử trong metadata, mục nguồn hoặc changelog nếu cần truy vết.
 - Sau khi điền mẫu, xóa placeholder, hàng ví dụ và hướng dẫn điền. Bỏ mục tùy chọn không áp dụng nếu cấu trúc repo cho phép. Giữ trạng thái và nguồn đúng sự thật.
 
+## Viết gọn, không lặp
+
+- Mỗi nội dung chỉ nằm ở một nơi; nơi khác dẫn mã hoặc link.
+- Given–When–Then không bắt buộc; dùng dạng ngắn nhất mà người nghiệm thu vẫn kiểm tra được.
+- Không mô tả lại giao diện đã rõ trên Figma; chỉ ghi điều Figma chưa nói rõ.
+- Chỉ viết hành vi thay đổi hoặc cần lưu ý, không chép lại toàn bộ hành vi hiện có.
+- Mục không có nội dung thì bỏ hẳn nếu cấu trúc repo cho phép.
+
+## Mô tả issue của ticket
+
+- Khi ticket được lưu thành file trong repo và cũng có issue trên tracker, mô tả issue phải là đúng nội dung file ticket theo mẫu ticket của repo đích (bỏ dòng tiêu đề H1 vì đã có ở title issue), không viết bản tóm tắt riêng.
+- Chỉ bổ sung tối thiểu: permalink theo SHA đã commit cho mục tham chiếu, link nguồn yêu cầu nếu có.
+- Sau khi cập nhật mô tả, đọc lại issue và đối chiếu với file ticket; khi file đổi thì đồng bộ lại.
+- Quy tắc cụ thể (đường dẫn mẫu, cách cập nhật) lấy từ `AGENTS.md` của repo đích.
+
 ## Đặt nội dung vào đúng tài liệu
 
 | Tài liệu | Người đọc cần tìm thấy |

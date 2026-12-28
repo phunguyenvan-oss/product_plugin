@@ -27,6 +27,10 @@ Mọi văn xuôi do bot soạn trong Product docs, ticket và handoff phải vi�
 
 Giữ nguyên tiếng Anh cho thuật ngữ chuyên môn cần thiết; tên component/Design System; đặc tính kỹ thuật như `size` và `color`; IDs; tên file; schema/YAML keys; field/API/code/enum/state literal; và nguyên văn UI copy khi dịch sẽ làm thay đổi literal hoặc hành vi. Phần văn xuôi, tên nhãn và heading dùng tiếng Việt nếu template cho phép; giữ đúng literal tiếng Anh khi template/schema bắt buộc và không tự đổi cấu trúc.
 
+## Issue description for tickets
+
+When a ticket exists both as a file in the target repository and as an issue on its tracker, the issue description must equal the ticket file content (drop the H1, since the title is the issue title), written to the repository's own ticket template. Do not write a separate summary. Allowed additions are minimal: SHA permalinks in the references section and the requester's source link. After every update, read the issue back and compare it with the file; re-sync when the file changes. Take the template path, update method and any extra rules from the target repository's `AGENTS.md`. See `templates/DOCUMENT-WRITING-STANDARD.md` for length and no-repetition principles.
+
 ## Platform evidence and adaptation
 
 Evidence from one platform can inform a request for another platform, but does not define its exact interaction or presentation. Distinguish observed behavior from any proposed adaptation, and do not omit a required function only because available evidence covers a different platform.
