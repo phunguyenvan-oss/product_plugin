@@ -38,7 +38,7 @@ Chỉ có hai kết quả: Passed hoặc Failed. TC không chạy được vì m
 
 ### 4.1. <TC ID> — <Tên test>
 
-- **AC liên quan** — <AC ID>
+- **AC liên quan** — <AC ID; ticket không có AC thì ghi Business rule>
 - **Tài khoản / Vai trò** — <Vai trò test>
 - **Tần suất** — <Luôn luôn / x/y lần>
 - **Điều kiện trước** — <Dữ liệu mẫu và trạng thái cần có>

@@ -4,10 +4,10 @@
 
 ## 1. Chia nhỏ task
 
-- Mỗi task con là một lát cắt dọc nhỏ nhất mà QC nghiệm thu được độc lập: một luồng, một trạng thái hoặc một nhóm AC có kết quả quan sát được. Không chia theo lớp kỹ thuật nếu lớp đó không tự nghiệm thu được (ví dụ chỉ "tạo bảng DB").
+- Mỗi task con là một lát cắt dọc nhỏ nhất mà QC nghiệm thu được độc lập: một luồng, một trạng thái hoặc một nhóm AC có kết quả quan sát được. Ticket không có AC thì dùng Business rule của ticket thay cho AC. Không chia theo lớp kỹ thuật nếu lớp đó không tự nghiệm thu được (ví dụ chỉ "tạo bảng DB").
 - Task con nằm dưới issue bàn giao gốc (child task, sub-task hoặc task list theo tracker của dự án). Issue gốc giữ link Product Docs tại SHA đã duyệt; task con chỉ link lại issue gốc và các AC/BR/UX liên quan, không chép spec.
 - Mỗi task con ghi: kết quả nghiệm thu, AC/BR/UX liên quan, lớp thực hiện (BE, FE hoặc cả hai), phụ thuộc, bộ dữ liệu mẫu dùng để test và đã `Passed` hay chưa. Dùng [mẫu task con](../templates/CHILD-TASK-TEMPLATE.md).
-- Mỗi AC trong phạm vi thuộc ít nhất một task con. AC chưa có task con thì ghi rõ lý do (ngoài phạm vi, bị chặn bởi câu hỏi mở).
+- Mỗi AC (hoặc Business rule của ticket khi không có AC) trong phạm vi thuộc ít nhất một task con. Mục chưa có task con thì ghi rõ lý do (ngoài phạm vi, bị chặn bởi câu hỏi mở).
 - Kích thước gợi ý: Dev làm xong và QC test xong trong khoảng một đến hai ngày. Task lớn hơn thì chia tiếp.
 - Đánh số thứ tự giao (`T1`, `T2`, …) theo phụ thuộc: API và dữ liệu nền trước, luồng chính trước luồng phụ, trạng thái lỗi và quyền sau luồng chính khi không phụ thuộc ngược.
 

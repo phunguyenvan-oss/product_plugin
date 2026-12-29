@@ -20,7 +20,7 @@ description: "Design evidence-traceable acceptance, integration, UX, security-pe
 Resolve project/ticket/code revision/approved docs using `developer-ticket-context`; follow applicable project `AGENTS.md`. Read approved US/BR/AC, UX flows/screens/interactions/state transitions, Markdown DS contracts and FE/BE integration dependencies. Review proposed FE/BE commits and existing tests when authorized.
 
 ## Procedure
-1. Create a **requirement-to-test matrix** per AC ID; retain BR/UX/DS references for observable behavior and record whether test is FE, BE, E2E or non-functional where specified.
+1. Create a **requirement-to-test matrix** per AC ID; when the ticket has no Acceptance Criteria (Business rules carry the behaviour), use one row per ticket Business rule instead; retain BR/UX/DS references for observable behavior and record whether test is FE, BE, E2E or non-functional where specified.
 2. Cover positive, negative, boundary, permissions, empty/loading/error/retry, accessibility, concurrent or race scenarios only when relevant. Distinguish explicit acceptance from risk-driven exploratory scenarios.
 3. Identify dependencies, fixtures, environment and data setup. Test on the project's sample data (seed scripts, fixtures, per-role test accounts) on local or test environments only; record the dataset per test and prepare explicit records for edge, error and permission cases. Never use production or real customer data, and avoid unsafe destructive testing.
 4. Rank critical journeys and regression tests by customer/business impact, likelihood and change footprint.

@@ -13,7 +13,7 @@
 
 Khi ticket có nhiều luồng hoặc chỉ bàn giao một phần feature, ghi rõ phạm vi theo từng luồng. Mỗi dòng mô tả phần được triển khai trong ticket và kết quả Dev hoặc QC có thể nghiệm thu.
 
-| Luồng trong phạm vi | Kết quả nghiệm thu | AC, BR và UX liên quan | Link tới contract hoặc triển khai hiện có | Tình trạng phụ thuộc |
+| Luồng trong phạm vi | Kết quả nghiệm thu | AC (hoặc Business rule nếu ticket không có AC), BR và UX liên quan | Link tới contract hoặc triển khai hiện có | Tình trạng phụ thuộc |
 |---|---|---|---|---|
 | <Tên luồng và phần bàn giao> | <Kết quả quan sát được và điều kiện đạt> | <ID và link tới mục áp dụng> | <Link đã xác minh, hoặc ghi rõ chưa có> | <Có thể triển khai độc lập, phụ thuộc đã đáp ứng hoặc còn chờ> |
 
@@ -23,9 +23,9 @@ Khi có phụ thuộc, nêu rõ phụ thuộc vào luồng, tài liệu hoặc p
 
 Chia phạm vi thành task con nhỏ nhất mà QC nghiệm thu được độc lập và giao cuốn chiếu theo thứ tự, theo [Quy ước giao việc Dev + QC](../references/dev-qc-delivery-contract.md). Mỗi task con tạo theo [mẫu task con](CHILD-TASK-TEMPLATE.md). Bỏ mục này khi ticket chỉ có một kết quả nghiệm thu.
 
-| Thứ tự | Task con | Lớp | AC liên quan | Phụ thuộc | Dữ liệu mẫu để test | Passed |
+| Thứ tự | Task con | Lớp | AC hoặc Business rule liên quan | Phụ thuộc | Dữ liệu mẫu để test | Passed |
 |---|---|---|---|---|---|---|
-| `T1` | <Kết quả nghiệm thu và link task> | <BE / FE / BE + FE> | <AC ID> | <Task hoặc API cần xong trước, hoặc `Không`> | <Bộ seed, tài khoản theo vai trò> | <Có / Chưa> |
+| `T1` | <Kết quả nghiệm thu và link task> | <BE / FE / BE + FE> | <AC ID hoặc Business rule> | <Task hoặc API cần xong trước, hoặc `Không`> | <Bộ seed, tài khoản theo vai trò> | <Có / Chưa> |
 
 QC gắn label `Passed` lên task con khi pass. Issue gốc chỉ nghiệm thu xong khi mọi task con đã `Passed` và không còn test case mơ hồ chờ PO.
 

@@ -9,7 +9,7 @@
 
 ## Kết quả nghiệm thu
 
-| AC, BR và UX liên quan | Kết quả QC quan sát được |
+| AC (hoặc Business rule nếu ticket không có AC), BR và UX liên quan | Kết quả QC quan sát được |
 |---|---|
 | <ID và link tới mục áp dụng> | <Hành vi, trạng thái hoặc dữ liệu đúng khi đạt> |
 
@@ -27,9 +27,9 @@
 - **Commit / build** — <SHA hoặc build>
 - **Dev tự kiểm** — <Lệnh build/test/gate đã chạy và kết quả thật>
 
-| AC | Cách xử lý | Kết quả tự kiểm |
+| AC hoặc Business rule | Cách xử lý | Kết quả tự kiểm |
 |---|---|---|
-| <AC ID> | <File hoặc endpoint chính> | <Đạt / Chưa đạt và lý do> |
+| <AC ID hoặc Business rule> | <File hoặc endpoint chính> | <Đạt / Chưa đạt và lý do> |
 
 ## Kết quả QC
 

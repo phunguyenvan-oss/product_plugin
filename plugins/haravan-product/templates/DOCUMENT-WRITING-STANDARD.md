@@ -10,6 +10,23 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 - Ghi trực tiếp nội dung đã xác nhận ở mục phù hợp. Các câu như “theo quyết định của PO”, “PO chốt như trao đổi” hay “tham khảo chat” không đủ để Dev hoặc QC thực hiện. Giữ nguồn, link xác nhận hoặc lịch sử trong metadata, mục nguồn hoặc changelog nếu cần truy vết.
 - Sau khi điền mẫu, xóa placeholder, hàng ví dụ và hướng dẫn điền. Bỏ mục tùy chọn không áp dụng nếu cấu trúc repo cho phép. Giữ trạng thái và nguồn đúng sự thật.
 
+## Viết gọn, không lặp
+
+- Mỗi nội dung chỉ nằm ở một nơi; nơi khác dẫn mã hoặc link. Không lặp cùng một ý ở User Story, Business Rule và AC (ticket không có AC).
+- Given–When–Then không bắt buộc; dùng dạng ngắn nhất mà người nghiệm thu vẫn kiểm tra được.
+- Không mô tả lại giao diện đã rõ trên Figma; chỉ ghi điều Figma chưa nói rõ.
+- Chỉ viết hành vi thay đổi hoặc cần lưu ý, không chép lại toàn bộ hành vi hiện có.
+- Mục không có nội dung thì bỏ hẳn nếu cấu trúc repo cho phép.
+
+## Mô tả issue của ticket
+
+- Khi ticket được lưu thành file trong repo và cũng có issue trên tracker, mô tả issue phải là đúng nội dung file ticket theo mẫu ticket của repo đích (bỏ dòng tiêu đề H1 vì đã có ở title issue), không viết bản tóm tắt riêng.
+- Cấu trúc ticket theo mẫu của repo đích: không có Acceptance Criteria; Business rules viết thẳng các rule quan trọng thành gạch đầu dòng, gom theo nhóm in đậm khi nhiều rule, không kèm link; mọi link và dòng duyệt gom vào mục Tham chiếu ở cuối ticket; mục không có nội dung thì bỏ hẳn cả tiêu đề.
+- Ảnh chụp màn hình hiện trạng chèn ngay ở mục Why: khoanh khung đỏ vùng thay đổi, một câu dẫn ghi đường dẫn menu, alt text nói khung đỏ là gì; đã có ảnh thì không tả lại bằng lời và không nhắc lại ảnh ở mục khác.
+- Chỉ bổ sung tối thiểu: permalink theo SHA đã commit cho mục tham chiếu, link nguồn yêu cầu nếu có.
+- Sau khi cập nhật mô tả, đọc lại issue và đối chiếu với file ticket; khi file đổi thì đồng bộ lại.
+- Quy tắc cụ thể (đường dẫn mẫu, cách cập nhật) lấy từ `AGENTS.md` của repo đích.
+
 ## Đặt nội dung vào đúng tài liệu
 
 | Tài liệu | Người đọc cần tìm thấy |
