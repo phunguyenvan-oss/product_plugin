@@ -12,7 +12,7 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 
 ## Viết gọn, không lặp
 
-- Mỗi nội dung chỉ nằm ở một nơi; nơi khác dẫn mã hoặc link. Trong ticket, không lặp ý giữa User Story và Business rules.
+- Mỗi nội dung chỉ nằm ở một nơi; nơi khác dẫn mã hoặc link. Không lặp cùng một ý ở User Story, Business Rule và AC (ticket không có AC).
 - Given–When–Then không bắt buộc; dùng dạng ngắn nhất mà người nghiệm thu vẫn kiểm tra được.
 - Không mô tả lại giao diện đã rõ trên Figma; chỉ ghi điều Figma chưa nói rõ.
 - Chỉ viết hành vi thay đổi hoặc cần lưu ý, không chép lại toàn bộ hành vi hiện có.
