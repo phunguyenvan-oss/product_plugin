@@ -26,7 +26,7 @@ Use at the start of each developer task and again when a ticket or Product Doc r
 4. At the **pinned docs revision**, read the actual approved ticket/spec files and linked requirements, UX and design references applicable to the assigned role. Read a manifest only if the selected repository documents one.
 5. Check file existence, ID links, status/approval and cross-references. Collect dependencies and both direct and reverse links where change impact is relevant.
 6. Confirm Product Spec baseline and code baseline are distinct when docs/code live in separate repos. Never silently switch to the latest docs revision.
-7. Produce a short context digest with sources, paths, refs, covered AC IDs, unknowns and blockers. Send only relevant files to FE/BE skills.
+7. Produce a short context digest with sources, paths, refs, covered AC IDs (or ticket Business rules when the ticket has no AC), unknowns and blockers. Send only relevant files to FE/BE skills.
 
 ## Conflict handling
 - Ticket mismatch or unapproved docs: mark `BLOCKED`/`NEEDS_CLARIFICATION` rather than coding definitive behavior.
@@ -35,7 +35,7 @@ Use at the start of each developer task and again when a ticket or Product Doc r
 - Changes to approved docs during execution: run `IMPACT_CHECK`, report impact and request confirmation before rebasing behavior.
 
 ## Output
-A context manifest (in response or workflow record, not necessarily a new repo file): project, ticket, repo, code ref, docs ref, linked US/BR/AC/UX/DS, dependencies, applicable `AGENTS.md` paths, status and clarification items.
+A context manifest (in response or workflow record, not necessarily a new repo file): project, ticket, repo, code ref, docs ref, linked US/BR/AC/UX/DS (Business rules of the ticket stand in for AC when there is none), dependencies, applicable `AGENTS.md` paths, status and clarification items.
 
 ## Safety
 No writes to Product Specs, no automatic approval, no credential disclosure. Read only files authorized for the assigned project.
