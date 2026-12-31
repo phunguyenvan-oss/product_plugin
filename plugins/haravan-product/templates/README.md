@@ -6,6 +6,7 @@
 
 | Đầu ra | Mẫu |
 |---|---|
+| Mô tả issue của ticket Product | Ticket template của repo đích và [chuẩn viết mô tả issue](DOCUMENT-WRITING-STANDARD.md#mô-tả-issue-của-ticket) |
 | Nghiên cứu cấp sản phẩm, module và tính năng | [Research Index](PRODUCT-RESEARCH-INDEX-TEMPLATE.md), [Module Research](MODULE-RESEARCH-TEMPLATE.md), [Feature Research](RESEARCH-TEMPLATE.md) |
 | Dữ liệu chuyển tiếp từ nghiên cứu | [Research Handoff JSON](RESEARCH-HANDOFF-TEMPLATE.json), [Research Registry TSV](RESEARCH-REGISTRY-TEMPLATE.tsv) |
 | Giả thuyết cơ hội | [Opportunity Brief](OPPORTUNITY-BRIEF-TEMPLATE.md) |

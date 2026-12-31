@@ -27,9 +27,11 @@ Mọi văn xuôi do bot soạn trong Product docs, ticket và handoff phải vi�
 
 Giữ nguyên tiếng Anh cho thuật ngữ chuyên môn cần thiết; tên component/Design System; đặc tính kỹ thuật như `size` và `color`; IDs; tên file; schema/YAML keys; field/API/code/enum/state literal; và nguyên văn UI copy khi dịch sẽ làm thay đổi literal hoặc hành vi. Phần văn xuôi, tên nhãn và heading dùng tiếng Việt nếu template cho phép; giữ đúng literal tiếng Anh khi template/schema bắt buộc và không tự đổi cấu trúc.
 
-## Issue description for tickets
+## Mô tả issue của ticket
 
-When a ticket exists both as a file in the target repository and as an issue on its tracker, the issue description must equal the ticket file content (drop the H1, since the title is the issue title), written to the repository's own ticket template. Do not write a separate summary. Keep the repository's ticket structure as is: no Acceptance Criteria, Business rules written out in full as bullets (grouped under bold headings when there are many) without links, all links and the approval line collected in the references section at the end, empty sections dropped entirely. A current-state screenshot goes inline in the Why section, with the changed area boxed in red and a one-line caption naming the menu path; it is the only image or link allowed before the references section and is not repeated elsewhere. Allowed additions are minimal: SHA permalinks in the references section and the requester's source link (for example a Lark row), which goes in the ticket's Changelog. After every update, read the issue back and compare it with the file; re-sync when the file changes. Take the template path, update method and any extra rules from the target repository's `AGENTS.md`. See `templates/DOCUMENT-WRITING-STANDARD.md` for length and no-repetition principles.
+Đọc template ticket và quy trình trong `AGENTS.md` hoặc README của repo đích trước khi soạn. Nếu repo dùng mô tả issue làm nơi lưu ticket, soạn trực tiếp trên tracker, không tạo hay cập nhật bản sao Markdown. Thay đổi chỉ ở mô tả issue không cần branch trong quy trình này. Khi sửa file trong repo, dùng branch theo quy ước dự án.
+
+Sau khi lưu, đọc lại mô tả issue và đối chiếu với nội dung đã gửi. Dùng [Chuẩn viết tài liệu](../../templates/DOCUMENT-WRITING-STANDARD.md#mô-tả-issue-của-ticket) để kiểm tra cách trình bày, ảnh trong Why, Changelog và Tham chiếu. Template và quy trình của repo đích được ưu tiên.
 
 ## Platform evidence and adaptation
 

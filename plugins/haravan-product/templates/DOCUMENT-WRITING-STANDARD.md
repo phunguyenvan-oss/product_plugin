@@ -20,12 +20,11 @@ Tài liệu phải đủ rõ để người đọc tiếp nhận công việc t�
 
 ## Mô tả issue của ticket
 
-- Khi ticket được lưu thành file trong repo và cũng có issue trên tracker, mô tả issue phải là đúng nội dung file ticket theo mẫu ticket của repo đích (bỏ dòng tiêu đề H1 vì đã có ở title issue), không viết bản tóm tắt riêng.
-- Cấu trúc ticket theo mẫu của repo đích: không có Acceptance Criteria; Business rules viết thẳng các rule quan trọng thành gạch đầu dòng, gom theo nhóm in đậm khi nhiều rule, không kèm link; mọi link và dòng duyệt gom vào mục Tham chiếu ở cuối ticket; mục không có nội dung thì bỏ hẳn cả tiêu đề.
-- Ảnh chụp màn hình hiện trạng chèn ngay ở mục Why: khoanh khung đỏ vùng thay đổi, một câu dẫn ghi đường dẫn menu, alt text nói khung đỏ là gì; đã có ảnh thì không tả lại bằng lời và không nhắc lại ảnh ở mục khác.
-- Chỉ bổ sung tối thiểu: permalink theo SHA đã commit cho mục tham chiếu, link nguồn yêu cầu nếu có.
-- Sau khi cập nhật mô tả, đọc lại issue và đối chiếu với file ticket; khi file đổi thì đồng bộ lại.
-- Quy tắc cụ thể (đường dẫn mẫu, cách cập nhật) lấy từ `AGENTS.md` của repo đích.
+- Dùng template và quy trình trong `AGENTS.md` hoặc README của repo đích. Khi mô tả issue là nơi lưu ticket, viết và cập nhật trực tiếp trên tracker. Không tạo hoặc cập nhật bản sao Markdown trong repo. Tạo branch theo quy ước của repo đích; với quy trình này, thay đổi chỉ diễn ra trên tracker không cần branch.
+- Với mẫu ticket gọn, dùng title của issue làm tiêu đề, bỏ số thứ tự ở heading và bỏ mục rỗng. Ticket nhỏ có thể gộp Goal vào Why. Business rules ghi điều kiện, kết quả và ngoại lệ dưới dạng gạch đầu dòng. AC chi tiết nằm trong User Story khi template ticket không có mục AC.
+- Nếu PO gửi ảnh cho thấy vùng bị ảnh hưởng, chèn ngay trong Why để Dev và QC thấy sớm. Khoanh đỏ vùng thay đổi, ghi đường dẫn menu và dùng alt text mô tả vùng đó. Bỏ khối ảnh nếu không có ảnh phù hợp.
+- Đặt Changelog ngay trước Tham chiếu theo mẫu hiện hành. Nếu có link nguồn yêu cầu, ghi ở Changelog. Gom link tài liệu, permalink theo SHA và trạng thái duyệt vào Tham chiếu.
+- Sau khi lưu, đọc lại mô tả trên tracker để đối chiếu với nội dung đã gửi. Chỉ ghi trạng thái duyệt khi có xác nhận theo quy trình của repo đích.
 
 ## Đặt nội dung vào đúng tài liệu
 
